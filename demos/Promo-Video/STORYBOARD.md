@@ -32,7 +32,7 @@ For people who are asked "how do you do this?" again and again. 1920x1080, 30 fp
 | 158 | Outro | Everything one recording made, around the wordmark | outro-group-photo-launch |
 
 Music: "House Vibez" (Lily J, Mixkit free licence), 122 BPM. Effects: Freesound CC0, see `public/audio/sfx/FREESOUND-CREDITS.md`.
-The intro plays on the track's own breakdown (beats 96-128); `python music.py` builds that file (needed once after cloning).
+The intro plays on the track's own breakdown (beats 96-128); `python music.py` builds that file (needed once after cloning). The track is not in the repository: download it from https://mixkit.co and save it as `public/audio/bgm.mp3` first.
 Source shown in the intro: support.microsoft.com/en-us/windows/apps/steps-recorder-deprecation, captured 2026-12-26 with `node capture/deprecation.mjs`.
 Voice note: never start a line with "Polish"; the voice reads the capital as the nationality.
 Build: `python vo/tighten.py`, then `node render.mjs` (add shot names to redo only those, `intro` also renders the HyperFrames project again; writes the versions with and without music).

@@ -4,4 +4,5 @@ out/
 __pycache__/
 .hyperframes/
 snapshots/
+public/audio/bgm.mp3
 public/audio/bgm-with-intro.wav

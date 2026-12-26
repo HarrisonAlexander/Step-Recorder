@@ -66,8 +66,8 @@ Microsoft Software License Terms (Visual Studio 2022). Not open source.
 ==============================================================================
 
   "House Vibez" by Lily J, from Mixkit. NOT covered by the MIT License.
-    demos/Promo-Video/public/audio/bgm.mp3, and as background music in the
-    promo film. Mixkit Stock Music Free License and Mixkit User Terms:
+    Background music in the promo film. The track itself is not in this
+    repository. Mixkit Stock Music Free License and Mixkit User Terms:
     https://mixkit.co/license/ and https://mixkit.co/terms/
     To use this track in your own work, get it from Mixkit.
 
