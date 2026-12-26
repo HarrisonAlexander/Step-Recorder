@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+footage/
+hf/
+video/assets/
+video/renders/
+vo/*
+!vo/narration.json
+.build/

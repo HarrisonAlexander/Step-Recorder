@@ -1,0 +1,12 @@
+import { open } from './studio.mjs';
+let { b, p } = await open({ empty: true, dsf: 1 });
+await p.click('.sidebar .btn-record'); await new Promise(r => setTimeout(r, 500));
+await p.screenshot({ path: 'capture/p-new.png' }); await b.close();
+({ b, p } = await open({ dsf: 1 }));
+await p.click('.lib-item'); await new Promise(r => setTimeout(r, 1500));
+await p.screenshot({ path: 'capture/p-rec.png' });
+console.log(await p.evaluate(() => document.querySelector('.step, [class*=step-]')?.outerHTML.slice(0, 3500)));
+console.log(await p.evaluate(() => window.__calls));
+await p.click('[data-menu=publish]'); await new Promise(r => setTimeout(r, 400));
+await p.screenshot({ path: 'capture/p-pub.png' });
+await b.close();

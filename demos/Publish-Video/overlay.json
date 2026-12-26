@@ -1,0 +1,75 @@
+{
+  "cover": {
+    "seconds": 4,
+    "title": "Step Recorder",
+    "subtitle": "Publish a recording as a video and an agent skill",
+    "meta": "Training, part 2",
+    "logo": null,
+    "logo_alt": "Organisation logo",
+    "wordmark": []
+  },
+  "chapter_seconds": 4.6,
+  "chapters": [
+    {
+      "label": "Make a tutorial video",
+      "index": "01",
+      "beat": "video"
+    },
+    {
+      "label": "Make an agent skill",
+      "index": "02",
+      "beat": "skill"
+    },
+    {
+      "label": "Let the agent do it",
+      "index": "03",
+      "beat": "blank"
+    }
+  ],
+  "recap": {
+    "beat": "recap",
+    "items": [
+      [
+        "One recording",
+        "recording"
+      ],
+      [
+        "A guide to read",
+        "guide"
+      ],
+      [
+        "A video to watch",
+        "video"
+      ],
+      [
+        "A skill that does the work",
+        "skill"
+      ]
+    ],
+    "title": "Recap"
+  },
+  "signoff": {
+    "lines": [
+      "Step Recorder",
+      "Record it once. Share it with everyone."
+    ],
+    "logo": null,
+    "seconds": 5,
+    "url": ""
+  },
+  "caption_chars": 34,
+  "theme": {
+    "ground": "#000000",
+    "plate": "#1F2937",
+    "accent": "#F87171",
+    "ink": "#FFFFFF",
+    "caption_bg": "rgba(255,255,255,.95)",
+    "caption_border": "#E5E7EB",
+    "caption_edge": "#DC2626",
+    "caption_idle": "#6B7280",
+    "caption_live": "#DC2626",
+    "caption_done": "#111827",
+    "caption_shadow": "rgba(0,0,0,.18)",
+    "signoff_bg": null
+  }
+}

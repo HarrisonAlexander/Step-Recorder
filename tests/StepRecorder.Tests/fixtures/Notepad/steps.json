@@ -1,0 +1,265 @@
+{
+  "title": "How to add a timestamped note in Notepad",
+  "output": "C:\\Recordings\\demo",
+  "started": "2026-12-22T08:56:46.7964061-05:00",
+  "stopped": "2026-12-22T08:57:00.5541495-05:00",
+  "stepCount": 6,
+  "missedCount": 0,
+  "files": [],
+  "steps": [
+    {
+      "number": 1,
+      "time": "2026-12-22T08:56:47.1362511-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Text editor (document)\" in \"demo-notes.txt - Notepad\"",
+      "cursor": [
+        412,
+        245
+      ],
+      "windowTitle": "demo-notes.txt - Notepad",
+      "windowClass": "Notepad",
+      "processId": 12476,
+      "processName": "Notepad.exe",
+      "processPath": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+      "processVersion": "11.2609.11.0",
+      "element": {
+        "name": "Text editor",
+        "controlType": "document",
+        "controlTypeId": 50030,
+        "parentControlTypeId": 50033,
+        "className": "RichEditD2DPT",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          136,
+          205,
+          552,
+          1188
+        ],
+        "value": ""
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:RichEditD2DPT, ControlType:50030, FrameworkId:Win32, Name:Text editor, LocalizedControlType:document, BoundingRectangle:136,205,552,1188",
+        "AutomationId:, ClassName:NotepadTextBox, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:136,205,552,1188",
+        "AutomationId:, ClassName:Notepad, ControlType:50032, FrameworkId:Win32, Name:demo-notes.txt - Notepad, LocalizedControlType:window, BoundingRectangle:130,130,564,1301"
+      ],
+      "generatedInstruction": "Click in the **Text editor**.",
+      "hidden": false,
+      "screenshot": "screenshot0001.jpeg",
+      "screenshotBounds": [
+        127,
+        122,
+        570,
+        1312
+      ]
+    },
+    {
+      "number": 2,
+      "time": "2026-12-22T08:56:54.0438448-05:00",
+      "action": "Keyboard Input",
+      "description": "User keyboard input on \"Text editor (document)\" in \"*demo-notes.txt - Notepad\" \"Step Recorder demo\" [Enter] \"Recorded with steprec.exe, a standalone psr.exe clone.\" [Enter]",
+      "windowTitle": "*demo-notes.txt - Notepad",
+      "windowClass": "Notepad",
+      "processId": 12476,
+      "processName": "Notepad.exe",
+      "processPath": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+      "processVersion": "11.2609.11.0",
+      "element": {
+        "name": "Text editor",
+        "controlType": "document",
+        "controlTypeId": 50030,
+        "parentControlTypeId": 50033,
+        "className": "RichEditD2DPT",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          136,
+          205,
+          552,
+          1188
+        ],
+        "value": "S"
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:RichEditD2DPT, ControlType:50030, FrameworkId:Win32, Name:Text editor, LocalizedControlType:document, BoundingRectangle:136,205,552,1188",
+        "AutomationId:, ClassName:NotepadTextBox, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:136,205,552,1188",
+        "AutomationId:, ClassName:Notepad, ControlType:50032, FrameworkId:Win32, Name:*demo-notes.txt - Notepad, LocalizedControlType:window, BoundingRectangle:130,130,564,1301"
+      ],
+      "keys": "\"Step Recorder demo\" [Enter] \"Recorded with steprec.exe, a standalone psr.exe clone.\" [Enter]",
+      "keyTokens": [
+        "\"Step Recorder demo\"",
+        "[Enter]",
+        "\"Recorded with steprec.exe, a standalone psr.exe clone.\"",
+        "[Enter]"
+      ],
+      "generatedInstruction": "In the **Text editor**, type `Step Recorder demo`, press [[Enter]], type `Recorded with steprec.exe, a standalone psr.exe clone.`, then press [[Enter]].",
+      "hidden": false,
+      "screenshot": "screenshot0002.jpeg",
+      "screenshotBounds": [
+        127,
+        122,
+        570,
+        1312
+      ]
+    },
+    {
+      "number": 3,
+      "time": "2026-12-22T08:56:54.4244597-05:00",
+      "action": "User Comment",
+      "description": "User Comment: \"Typed the demo text; next, insert the time and date from the Edit menu\"",
+      "windowTitle": "*demo-notes.txt - Notepad",
+      "windowClass": "Notepad",
+      "processId": 12476,
+      "processName": "Notepad.exe",
+      "processPath": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+      "processVersion": "11.2609.11.0",
+      "comment": "Typed the demo text; next, insert the time and date from the Edit menu",
+      "generatedInstruction": "Typed the demo text; next, insert the time and date from the Edit menu",
+      "hidden": false,
+      "screenshot": "screenshot0003.jpeg",
+      "screenshotBounds": [
+        127,
+        122,
+        570,
+        1312
+      ]
+    },
+    {
+      "number": 4,
+      "time": "2026-12-22T08:56:55.4842428-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Edit (menu item)\" in \"*demo-notes.txt - Notepad\"",
+      "cursor": [
+        211,
+        188
+      ],
+      "windowTitle": "*demo-notes.txt - Notepad",
+      "windowClass": "Notepad",
+      "processId": 12476,
+      "processName": "Notepad.exe",
+      "processPath": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+      "processVersion": "11.2609.11.0",
+      "element": {
+        "name": "Edit",
+        "controlType": "menu item",
+        "controlTypeId": 50011,
+        "parentControlTypeId": 50010,
+        "automationId": "Edit",
+        "className": "Microsoft.UI.Xaml.Controls.MenuBarItem",
+        "frameworkId": "XAML",
+        "boundingRectangle": [
+          189,
+          172,
+          44,
+          32
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:Edit, ClassName:Microsoft.UI.Xaml.Controls.MenuBarItem, ControlType:50011, FrameworkId:XAML, Name:Edit, LocalizedControlType:menu item, BoundingRectangle:189,172,44,32",
+        "AutomationId:MenuBar, ClassName:, ControlType:50010, FrameworkId:XAML, Name:, LocalizedControlType:menu bar, BoundingRectangle:136,172,159,32",
+        "AutomationId:, ClassName:InputSiteWindowClass, ControlType:50033, FrameworkId:XAML, Name:, LocalizedControlType:pane, BoundingRectangle:136,172,552,33",
+        "AutomationId:, ClassName:Microsoft.UI.Content.DesktopChildSiteBridge, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:136,172,552,33",
+        "AutomationId:, ClassName:Notepad, ControlType:50032, FrameworkId:Win32, Name:*demo-notes.txt - Notepad, LocalizedControlType:window, BoundingRectangle:130,130,564,1301"
+      ],
+      "generatedInstruction": "Open the **Edit** menu.",
+      "hidden": false,
+      "screenshot": "screenshot0004.jpeg",
+      "screenshotBounds": [
+        127,
+        122,
+        570,
+        1312
+      ]
+    },
+    {
+      "number": 5,
+      "time": "2026-12-22T08:56:56.3167624-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Time/Date (menu item)\" in \"*demo-notes.txt - Notepad\"",
+      "cursor": [
+        305,
+        664
+      ],
+      "windowTitle": "*demo-notes.txt - Notepad",
+      "windowClass": "Microsoft.UI.Content.PopupWindowSiteBridge",
+      "processId": 12476,
+      "processName": "Notepad.exe",
+      "processPath": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+      "processVersion": "11.2609.11.0",
+      "element": {
+        "name": "Time/Date",
+        "controlType": "menu item",
+        "controlTypeId": 50011,
+        "parentControlTypeId": 50009,
+        "className": "MenuFlyoutItem",
+        "frameworkId": "XAML",
+        "boundingRectangle": [
+          194,
+          650,
+          222,
+          29
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:MenuFlyoutItem, ControlType:50011, FrameworkId:XAML, Name:Time/Date, LocalizedControlType:menu item, BoundingRectangle:194,650,222,29",
+        "AutomationId:, ClassName:MenuFlyout, ControlType:50009, FrameworkId:XAML, Name:, LocalizedControlType:menu, BoundingRectangle:189,204,232,516",
+        "AutomationId:, ClassName:Popup, ControlType:50032, FrameworkId:XAML, Name:Popup, LocalizedControlType:window, BoundingRectangle:0,0,0,0",
+        "AutomationId:, ClassName:InputSiteWindowClass, ControlType:50033, FrameworkId:XAML, Name:, LocalizedControlType:pane, BoundingRectangle:136,172,552,33",
+        "AutomationId:, ClassName:Microsoft.UI.Content.PopupWindowSiteBridge, ControlType:50033, FrameworkId:Win32, Name:PopupHost, LocalizedControlType:pane, BoundingRectangle:179,202,252,536",
+        "AutomationId:, ClassName:Notepad, ControlType:50032, FrameworkId:Win32, Name:*demo-notes.txt - Notepad, LocalizedControlType:window, BoundingRectangle:130,130,564,1301"
+      ],
+      "generatedInstruction": "Select **Time/Date** from the menu.",
+      "hidden": false,
+      "screenshot": "screenshot0005.jpeg",
+      "screenshotBounds": [
+        127,
+        122,
+        570,
+        1312
+      ]
+    },
+    {
+      "number": 6,
+      "time": "2026-12-22T08:56:59.9925502-05:00",
+      "action": "Keyboard Input",
+      "description": "User keyboard input on \"Text editor (document)\" in \"demo-notes.txt - Notepad\" [Ctrl+S]",
+      "windowTitle": "demo-notes.txt - Notepad",
+      "windowClass": "Notepad",
+      "processId": 12476,
+      "processName": "Notepad.exe",
+      "processPath": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+      "processVersion": "11.2609.11.0",
+      "element": {
+        "name": "Text editor",
+        "controlType": "document",
+        "controlTypeId": 50030,
+        "parentControlTypeId": 50033,
+        "className": "RichEditD2DPT",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          136,
+          205,
+          552,
+          1188
+        ],
+        "value": "Step Recorder demo\rRecorded with steprec.exe, a standalone psr.exe clone.\r8:56 AM 12/22/2026"
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:RichEditD2DPT, ControlType:50030, FrameworkId:Win32, Name:Text editor, LocalizedControlType:document, BoundingRectangle:136,205,552,1188",
+        "AutomationId:, ClassName:NotepadTextBox, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:136,205,552,1188",
+        "AutomationId:, ClassName:Notepad, ControlType:50032, FrameworkId:Win32, Name:demo-notes.txt - Notepad, LocalizedControlType:window, BoundingRectangle:130,130,564,1301"
+      ],
+      "keys": "[Ctrl+S]",
+      "keyTokens": [
+        "[Ctrl+S]"
+      ],
+      "generatedInstruction": "In the **Text editor**, press [[Ctrl+S]] (save).",
+      "hidden": false,
+      "screenshot": "screenshot0006.jpeg",
+      "screenshotBounds": [
+        127,
+        122,
+        570,
+        1312
+      ]
+    }
+  ]
+}

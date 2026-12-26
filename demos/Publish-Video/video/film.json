@@ -1,0 +1,130 @@
+{
+  "name": "step-recorder-publish",
+  "take": "../footage",
+  "vo": "../vo",
+  "out": ".",
+  "beats": [
+    "intro",
+    "open",
+    "publish",
+    "video",
+    "render",
+    "watch",
+    "skill",
+    "install",
+    "inside",
+    "blank",
+    "ask",
+    "finds",
+    "import",
+    "build",
+    "result",
+    "check",
+    "recap",
+    "end-of-take"
+  ],
+  "lines": {},
+  "pieces": {
+    "import": [
+      [
+        "import",
+        "import+1.6"
+      ],
+      [
+        "import+7.7",
+        "import+11.3"
+      ],
+      [
+        "import+16.9",
+        "import+18.9"
+      ],
+      [
+        "build-1.3",
+        "build"
+      ]
+    ],
+    "render": [
+      [
+        "render",
+        "render+4.1"
+      ],
+      [
+        "rendered-0.6",
+        "watch"
+      ]
+    ],
+    "finds": [
+      [
+        "finds",
+        "skill-loaded+2.5"
+      ],
+      [
+        "import-1.4",
+        "import-0.1"
+      ]
+    ],
+    "watch": [
+      [
+        "watch",
+        "player-asked-0.2"
+      ],
+      [
+        "player+1.6",
+        "player+7.2"
+      ]
+    ],
+    "build": [
+      [
+        "build+6.1",
+        "build+7.5"
+      ],
+      [
+        "build+10.5",
+        "build+11.5"
+      ],
+      [
+        "build+14.8",
+        "build+16.0"
+      ],
+      [
+        "build+19.4",
+        "build+20.9"
+      ],
+      [
+        "build+28.0",
+        "build+29.3"
+      ],
+      [
+        "build+32.3",
+        "build+34.3"
+      ]
+    ]
+  },
+  "fast": {
+    "build": 2.0
+  },
+  "timing": {
+    "first_lead": 0.6,
+    "gap": 0.3,
+    "keep": 0.5,
+    "max_speed": 1.6
+  },
+  "voice": {
+    "voice_id": "YOUR_VOICE_ID",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.1,
+    "speed": 0.97,
+    "context": true
+  },
+  "loudness": {
+    "target_lufs": -18.5,
+    "peak": 0.89,
+    "denoise": 0.9
+  },
+  "captions": {
+    "replace": {}
+  }
+}
+

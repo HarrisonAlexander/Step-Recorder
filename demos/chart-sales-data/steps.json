@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 2,
+  "title": "How to chart sales data from the web",
+  "output": "C:\\Recordings\\demo",
+  "started": "2026-12-25T15:21:58.6591113-05:00",
+  "stopped": "2026-12-25T15:23:33.0483096-05:00",
+  "stepCount": 13,
+  "missedCount": 0,
+  "files": [],
+  "steps": [
+    {
+      "number": 1,
+      "time": "2026-12-25T15:22:09.5545391-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Data (Tab Item)\" in \"Sales report.xlsx - Excel\"",
+      "cursor": [
+        439,
+        134
+      ],
+      "windowTitle": "Sales report.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "Data",
+        "controlType": "Tab Item",
+        "controlTypeId": 50019,
+        "parentControlTypeId": 50018,
+        "parentName": "Ribbon Tabs",
+        "automationId": "TabData",
+        "className": "NetUIRibbonTab",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          417,
+          119,
+          44,
+          30
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:TabData, ClassName:NetUIRibbonTab, ControlType:50019, FrameworkId:Win32, Name:Data, LocalizedControlType:Tab Item, BoundingRectangle:417,119,44,30",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50018, FrameworkId:Win32, Name:Ribbon Tabs, LocalizedControlType:Pane, BoundingRectangle:98,119,1770,30",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Select the **Data** tab.",
+      "hidden": false,
+      "screenshot": "screenshot0001.jpeg",
+      "screenshotBounds": [
+        39,
+        70,
+        1842,
+        995
+      ]
+    },
+    {
+      "number": 2,
+      "time": "2026-12-25T15:22:14.3816438-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"From Web (Button)\" in \"Sales report.xlsx - Excel\"",
+      "cursor": [
+        147,
+        191
+      ],
+      "windowTitle": "Sales report.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "From Web",
+        "controlType": "Button",
+        "controlTypeId": 50000,
+        "parentControlTypeId": 50026,
+        "parentName": "Get & Transform Data",
+        "automationId": "GetPowerQueryDataFromWeb",
+        "className": "NetUIRibbonButton",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          104,
+          179,
+          87,
+          24
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:GetPowerQueryDataFromWeb, ClassName:NetUIRibbonButton, ControlType:50000, FrameworkId:Win32, Name:From Web, LocalizedControlType:Button, BoundingRectangle:104,179,87,24",
+        "AutomationId:, ClassName:NetUIChunk, ControlType:50026, FrameworkId:Win32, Name:Get & Transform Data, LocalizedControlType:Group, BoundingRectangle:52,151,333,96",
+        "AutomationId:, ClassName:NetUIOrderedGroup, ControlType:50026, FrameworkId:Win32, Name:Data, LocalizedControlType:Group, BoundingRectangle:52,149,1792,100",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50033, FrameworkId:Win32, Name:Lower Ribbon, LocalizedControlType:Pane, BoundingRectangle:48,149,1796,100",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Click the **From Web** button.",
+      "hidden": false,
+      "screenshot": "screenshot0002.jpeg",
+      "screenshotBounds": [
+        39,
+        70,
+        1842,
+        995
+      ]
+    },
+    {
+      "number": 3,
+      "time": "2026-12-25T15:22:25.0287511-05:00",
+      "action": "Keyboard Input",
+      "description": "User keyboard input on \"URL (edit)\" in \"From Web\" \"https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv\"",
+      "windowTitle": "From Web",
+      "windowClass": "WindowsForms10.Window.20008.app.0.165f26b_r71_ad1",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "URL",
+        "controlType": "edit",
+        "controlTypeId": 50004,
+        "parentControlTypeId": 50033,
+        "parentName": "From Web",
+        "frameworkId": "InternetExplorer",
+        "boundingRectangle": [
+          640,
+          511,
+          402,
+          22
+        ],
+        "value": "h"
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:, ControlType:50004, FrameworkId:InternetExplorer, Name:URL, LocalizedControlType:edit, BoundingRectangle:640,511,402,22",
+        "AutomationId:modalDialog, ClassName:, ControlType:50033, FrameworkId:InternetExplorer, Name:From Web, LocalizedControlType:dialog, BoundingRectangle:610,406,700,220",
+        "AutomationId:, ClassName:, ControlType:50033, FrameworkId:InternetExplorer, Name:, LocalizedControlType:pane, BoundingRectangle:610,406,700,216",
+        "AutomationId:, ClassName:Internet Explorer_Server, ControlType:50033, FrameworkId:Win32, Name:ms-pq://pq.microsoft.com/Views/FloatingDialog/FloatingDialog.htm, LocalizedControlType:pane, BoundingRectangle:610,406,700,220",
+        "AutomationId:, ClassName:Shell DocObject View, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:610,406,700,220",
+        "AutomationId:, ClassName:Shell Embedding, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:610,406,700,220",
+        "AutomationId:webBrowser, ClassName:WindowsForms10.Window.8.app.0.165f26b_r71_ad1, ControlType:50033, FrameworkId:WinForm, Name:, LocalizedControlType:pane, BoundingRectangle:610,406,700,220",
+        "AutomationId:BuilderDialog, ClassName:WindowsForms10.Window.20008.app.0.165f26b_r71_ad1, ControlType:50032, FrameworkId:WinForm, Name:From Web, LocalizedControlType:window, BoundingRectangle:609,405,702,222",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "keys": "\"https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv\"",
+      "keyTokens": [
+        "\"https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv\""
+      ],
+      "generatedInstruction": "In the **URL** box, type `https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv`.",
+      "hidden": false,
+      "screenshot": "screenshot0003.jpeg",
+      "screenshotBounds": [
+        609,
+        405,
+        702,
+        222
+      ]
+    },
+    {
+      "number": 4,
+      "time": "2026-12-25T15:22:25.2074154-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"OK (button)\" in \"From Web\"",
+      "cursor": [
+        1177,
+        585
+      ],
+      "windowTitle": "From Web",
+      "windowClass": "WindowsForms10.Window.20008.app.0.165f26b_r71_ad1",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "OK",
+        "controlType": "button",
+        "controlTypeId": 50000,
+        "parentControlTypeId": 50033,
+        "parentName": "From Web",
+        "frameworkId": "InternetExplorer",
+        "boundingRectangle": [
+          1147,
+          574,
+          60,
+          22
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:, ControlType:50000, FrameworkId:InternetExplorer, Name:OK, LocalizedControlType:button, BoundingRectangle:1147,574,60,22",
+        "AutomationId:modalDialog, ClassName:, ControlType:50033, FrameworkId:InternetExplorer, Name:From Web, LocalizedControlType:dialog, BoundingRectangle:610,406,700,220",
+        "AutomationId:, ClassName:, ControlType:50033, FrameworkId:InternetExplorer, Name:, LocalizedControlType:pane, BoundingRectangle:610,406,700,216",
+        "AutomationId:, ClassName:Internet Explorer_Server, ControlType:50033, FrameworkId:Win32, Name:ms-pq://pq.microsoft.com/Views/FloatingDialog/FloatingDialog.htm, LocalizedControlType:pane, BoundingRectangle:610,406,700,220",
+        "AutomationId:, ClassName:Shell DocObject View, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:610,406,700,220",
+        "AutomationId:, ClassName:Shell Embedding, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:610,406,700,220",
+        "AutomationId:webBrowser, ClassName:WindowsForms10.Window.8.app.0.165f26b_r71_ad1, ControlType:50033, FrameworkId:WinForm, Name:, LocalizedControlType:pane, BoundingRectangle:610,406,700,220",
+        "AutomationId:BuilderDialog, ClassName:WindowsForms10.Window.20008.app.0.165f26b_r71_ad1, ControlType:50032, FrameworkId:WinForm, Name:From Web, LocalizedControlType:window, BoundingRectangle:609,405,702,222",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Click the **OK** button.",
+      "hidden": false,
+      "screenshot": "screenshot0004.jpeg",
+      "screenshotBounds": [
+        609,
+        405,
+        702,
+        222
+      ]
+    },
+    {
+      "number": 5,
+      "time": "2026-12-25T15:22:35.744426-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Load (button)\" in \"https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv\"",
+      "cursor": [
+        1141,
+        804
+      ],
+      "windowTitle": "https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv",
+      "windowClass": "WindowsForms10.Window.20008.app.0.165f26b_r71_ad1",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "Load",
+        "controlType": "button",
+        "controlTypeId": 50000,
+        "parentControlTypeId": 50033,
+        "parentName": "https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv",
+        "frameworkId": "InternetExplorer",
+        "boundingRectangle": [
+          1124,
+          793,
+          50,
+          22
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:, ControlType:50000, FrameworkId:InternetExplorer, Name:Load, LocalizedControlType:button, BoundingRectangle:1124,793,50,22",
+        "AutomationId:, ClassName:, ControlType:50033, FrameworkId:InternetExplorer, Name:https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv, LocalizedControlType:alert dialog, BoundingRectangle:521,187,878,658",
+        "AutomationId:modalDialog, ClassName:, ControlType:50033, FrameworkId:InternetExplorer, Name:https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv, LocalizedControlType:dialog, BoundingRectangle:521,187,878,658",
+        "AutomationId:, ClassName:, ControlType:50033, FrameworkId:InternetExplorer, Name:, LocalizedControlType:pane, BoundingRectangle:521,187,878,654",
+        "AutomationId:, ClassName:Internet Explorer_Server, ControlType:50033, FrameworkId:Win32, Name:ms-pq://pq.microsoft.com/Views/KoForm.htm, LocalizedControlType:pane, BoundingRectangle:521,187,878,658",
+        "AutomationId:, ClassName:Shell DocObject View, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:521,187,878,658",
+        "AutomationId:, ClassName:Shell Embedding, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:521,187,878,658",
+        "AutomationId:webBrowser, ClassName:WindowsForms10.Window.8.app.0.165f26b_r71_ad1, ControlType:50033, FrameworkId:WinForm, Name:, LocalizedControlType:pane, BoundingRectangle:521,187,878,658",
+        "AutomationId:ImportFromTextDialog, ClassName:WindowsForms10.Window.20008.app.0.165f26b_r71_ad1, ControlType:50032, FrameworkId:WinForm, Name:https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv, LocalizedControlType:window, BoundingRectangle:520,186,880,660",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Click the **Load** button.",
+      "hidden": false,
+      "screenshot": "screenshot0005.jpeg",
+      "screenshotBounds": [
+        520,
+        186,
+        880,
+        660
+      ]
+    },
+    {
+      "number": 6,
+      "time": "2026-12-25T15:22:50.3560408-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Insert (Tab Item)\" in \"Sales report.xlsx - Excel\"",
+      "cursor": [
+        177,
+        134
+      ],
+      "windowTitle": "Sales report.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "Insert",
+        "controlType": "Tab Item",
+        "controlTypeId": 50019,
+        "parentControlTypeId": 50018,
+        "parentName": "Ribbon Tabs",
+        "automationId": "TabInsert",
+        "className": "NetUIRibbonTab",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          152,
+          119,
+          51,
+          30
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:TabInsert, ClassName:NetUIRibbonTab, ControlType:50019, FrameworkId:Win32, Name:Insert, LocalizedControlType:Tab Item, BoundingRectangle:152,119,51,30",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50018, FrameworkId:Win32, Name:Ribbon Tabs, LocalizedControlType:Pane, BoundingRectangle:98,119,1770,30",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Select the **Insert** tab.",
+      "hidden": false,
+      "screenshot": "screenshot0006.jpeg",
+      "screenshotBounds": [
+        39,
+        70,
+        1842,
+        995
+      ]
+    },
+    {
+      "number": 7,
+      "time": "2026-12-25T15:22:52.3127769-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"PivotTable (Button)\" in \"Sales report.xlsx - Excel\"",
+      "cursor": [
+        89,
+        179
+      ],
+      "windowTitle": "Sales report.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "PivotTable",
+        "controlType": "Button",
+        "controlTypeId": 50000,
+        "parentControlTypeId": 50031,
+        "parentName": "PivotTable",
+        "className": "NetUIRibbonButton",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          60,
+          153,
+          59,
+          37
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:NetUIRibbonButton, ControlType:50000, FrameworkId:Win32, Name:PivotTable, LocalizedControlType:Button, BoundingRectangle:60,153,59,37",
+        "AutomationId:InsertPivotTableDropdown, ClassName:NetUISplitButtonAnchor, ControlType:50031, FrameworkId:Win32, Name:PivotTable, LocalizedControlType:SplitButton, BoundingRectangle:60,153,59,76",
+        "AutomationId:, ClassName:NetUIChunk, ControlType:50026, FrameworkId:Win32, Name:Tables, LocalizedControlType:Group, BoundingRectangle:52,151,250,96",
+        "AutomationId:, ClassName:NetUIOrderedGroup, ControlType:50026, FrameworkId:Win32, Name:Insert, LocalizedControlType:Group, BoundingRectangle:52,149,1792,100",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50033, FrameworkId:Win32, Name:Lower Ribbon, LocalizedControlType:Pane, BoundingRectangle:48,149,1796,100",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Click the **PivotTable** button.",
+      "hidden": false,
+      "screenshot": "screenshot0007.jpeg",
+      "screenshotBounds": [
+        39,
+        70,
+        1842,
+        995
+      ]
+    },
+    {
+      "number": 8,
+      "time": "2026-12-25T15:22:56.6319037-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"OK (Button)\" in \"PivotTable from table or range\"",
+      "cursor": [
+        309,
+        1004
+      ],
+      "windowTitle": "PivotTable from table or range",
+      "windowClass": "NUIDialog",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "OK",
+        "controlType": "Button",
+        "controlTypeId": 50000,
+        "parentControlTypeId": 50032,
+        "parentName": "PivotTable from table or range",
+        "className": "NetUIButton",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          283,
+          992,
+          52,
+          24
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:NetUIButton, ControlType:50000, FrameworkId:Win32, Name:OK, LocalizedControlType:Button, BoundingRectangle:283,992,52,24",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50032, FrameworkId:Win32, Name:PivotTable from table or range, LocalizedControlType:Window, BoundingRectangle:8,772,394,251",
+        "AutomationId:, ClassName:NUIDialog, ControlType:50032, FrameworkId:Win32, Name:PivotTable from table or range, LocalizedControlType:window, BoundingRectangle:0,741,410,290"
+      ],
+      "generatedInstruction": "Click the **OK** button.",
+      "hidden": false,
+      "screenshot": "screenshot0008.jpeg",
+      "screenshotBounds": [
+        7,
+        741,
+        396,
+        283
+      ],
+      "why": "A thousand rows is too many to read. A PivotTable adds them up."
+    },
+    {
+      "number": 9,
+      "time": "2026-12-25T15:23:08.712987-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Product line (CheckBox)\" in \"Sales report.xlsx - Excel\"",
+      "cursor": [
+        1516,
+        531
+      ],
+      "windowTitle": "Sales report.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "Product line",
+        "controlType": "CheckBox",
+        "controlTypeId": 50002,
+        "parentControlTypeId": 50020,
+        "parentName": "Product line. CheckboxUnchecked",
+        "className": "NetUIFIELDLISTCHECKBOX",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          1507,
+          521,
+          19,
+          20
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:NetUIFIELDLISTCHECKBOX, ControlType:50002, FrameworkId:Win32, Name:Product line, LocalizedControlType:CheckBox, BoundingRectangle:1507,521,19,20",
+        "AutomationId:, ClassName:NetUIFieldListItem, ControlType:50020, FrameworkId:Win32, Name:Product line. CheckboxUnchecked, LocalizedControlType:Text, BoundingRectangle:1504,520,304,21",
+        "AutomationId:, ClassName:NetUIFieldListGroupBox, ControlType:50026, FrameworkId:Win32, Name:Product line. CheckboxUnchecked, LocalizedControlType:Group, BoundingRectangle:1504,520,304,21",
+        "AutomationId:, ClassName:NetUIFieldListScrollView, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:1503,414,323,249",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50025, FrameworkId:Win32, Name:PivotTable Fields, LocalizedControlType:Custom Control, BoundingRectangle:1498,325,334,710",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:1498,325,334,710",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:1498,325,334,710",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50032, FrameworkId:Win32, Name:PivotTable Fields, LocalizedControlType:window, BoundingRectangle:1498,325,334,710",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:1490,290,350,752",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:1490,290,390,752",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Select the **Product line** check box.",
+      "hidden": false,
+      "screenshot": "screenshot0009.jpeg",
+      "screenshotBounds": [
+        39,
+        70,
+        1842,
+        995
+      ]
+    },
+    {
+      "number": 10,
+      "time": "2026-12-25T15:23:11.320038-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Total (CheckBox)\" in \"Sales report.xlsx - Excel\"",
+      "cursor": [
+        1516,
+        615
+      ],
+      "windowTitle": "Sales report.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "Total",
+        "controlType": "CheckBox",
+        "controlTypeId": 50002,
+        "parentControlTypeId": 50020,
+        "parentName": "Total. CheckboxUnchecked",
+        "className": "NetUIFIELDLISTCHECKBOX",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          1507,
+          605,
+          19,
+          20
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:NetUIFIELDLISTCHECKBOX, ControlType:50002, FrameworkId:Win32, Name:Total, LocalizedControlType:CheckBox, BoundingRectangle:1507,605,19,20",
+        "AutomationId:, ClassName:NetUIFieldListItem, ControlType:50020, FrameworkId:Win32, Name:Total. CheckboxUnchecked, LocalizedControlType:Text, BoundingRectangle:1504,604,304,21",
+        "AutomationId:, ClassName:NetUIFieldListGroupBox, ControlType:50026, FrameworkId:Win32, Name:Total. CheckboxUnchecked, LocalizedControlType:Group, BoundingRectangle:1504,604,304,21",
+        "AutomationId:, ClassName:NetUIFieldListScrollView, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:1503,414,323,249",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50025, FrameworkId:Win32, Name:PivotTable Fields, LocalizedControlType:Custom Control, BoundingRectangle:1498,325,334,710",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:1498,325,334,710",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:1498,325,334,710",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50032, FrameworkId:Win32, Name:PivotTable Fields, LocalizedControlType:window, BoundingRectangle:1498,325,334,710",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:1490,290,350,752",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:1490,290,390,752",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Select the **Total** check box.",
+      "hidden": false,
+      "screenshot": "screenshot0010.jpeg",
+      "screenshotBounds": [
+        39,
+        70,
+        1842,
+        995
+      ]
+    },
+    {
+      "number": 11,
+      "time": "2026-12-25T15:23:17.1533252-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Insert (Tab Item)\" in \"Sales report.xlsx - Excel\"",
+      "cursor": [
+        177,
+        134
+      ],
+      "windowTitle": "Sales report.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "Insert",
+        "controlType": "Tab Item",
+        "controlTypeId": 50019,
+        "parentControlTypeId": 50018,
+        "parentName": "Ribbon Tabs",
+        "automationId": "TabInsert",
+        "className": "NetUIRibbonTab",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          152,
+          119,
+          51,
+          30
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:TabInsert, ClassName:NetUIRibbonTab, ControlType:50019, FrameworkId:Win32, Name:Insert, LocalizedControlType:Tab Item, BoundingRectangle:152,119,51,30",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50018, FrameworkId:Win32, Name:Ribbon Tabs, LocalizedControlType:Pane, BoundingRectangle:98,119,1770,30",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Select the **Insert** tab.",
+      "hidden": false,
+      "screenshot": "screenshot0011.jpeg",
+      "screenshotBounds": [
+        39,
+        70,
+        1842,
+        995
+      ]
+    },
+    {
+      "number": 12,
+      "time": "2026-12-25T15:23:19.4555126-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Insert Column or Bar Chart (Menu Item)\" in \"Sales report.xlsx - Excel\"",
+      "cursor": [
+        753,
+        165
+      ],
+      "windowTitle": "Sales report.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "Insert Column or Bar Chart",
+        "controlType": "Menu Item",
+        "controlTypeId": 50011,
+        "parentControlTypeId": 50026,
+        "parentName": "Charts",
+        "automationId": "ChartTypeColumnInsertGallery",
+        "className": "NetUIAnchor",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          733,
+          153,
+          40,
+          24
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:ChartTypeColumnInsertGallery, ClassName:NetUIAnchor, ControlType:50011, FrameworkId:Win32, Name:Insert Column or Bar Chart, LocalizedControlType:Menu Item, BoundingRectangle:733,153,40,24",
+        "AutomationId:, ClassName:NetUIChunk, ControlType:50026, FrameworkId:Win32, Name:Charts, LocalizedControlType:Group, BoundingRectangle:638,151,333,96",
+        "AutomationId:, ClassName:NetUIOrderedGroup, ControlType:50026, FrameworkId:Win32, Name:Insert, LocalizedControlType:Group, BoundingRectangle:52,149,1792,100",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50033, FrameworkId:Win32, Name:Lower Ribbon, LocalizedControlType:Pane, BoundingRectangle:48,149,1796,100",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Click the **Insert Column or Bar Chart** button.",
+      "hidden": false,
+      "screenshot": "screenshot0012.jpeg",
+      "screenshotBounds": [
+        39,
+        70,
+        1842,
+        995
+      ]
+    },
+    {
+      "number": 13,
+      "time": "2026-12-25T15:23:22.1451643-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Clustered Column (List Item)\" in \"Sales report.xlsx - Excel\"",
+      "cursor": [
+        763,
+        235
+      ],
+      "windowTitle": "Sales report.xlsx - Excel",
+      "windowClass": "Net UI Tool Window",
+      "processId": 45708,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20254",
+      "element": {
+        "name": "Clustered Column",
+        "controlType": "List Item",
+        "controlTypeId": 50007,
+        "parentControlTypeId": 50026,
+        "parentName": "2-D Column",
+        "className": "NetUIGalleryButton",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          735,
+          207,
+          56,
+          56
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:NetUIGalleryButton, ControlType:50007, FrameworkId:Win32, Name:Clustered Column, LocalizedControlType:List Item, BoundingRectangle:735,207,56,56",
+        "AutomationId:, ClassName:NetUIGalleryCategoryContainer, ControlType:50026, FrameworkId:Win32, Name:2-D Column, LocalizedControlType:Group, BoundingRectangle:735,179,224,92",
+        "AutomationId:, ClassName:NetUIGalleryContainer, ControlType:50009, FrameworkId:Win32, Name:Insert Column or Bar Chart, LocalizedControlType:Menu, BoundingRectangle:733,177,228,412",
+        "AutomationId:, ClassName:NetUIToolWindow, ControlType:50009, FrameworkId:Win32, Name:Insert Column or Bar Chart, LocalizedControlType:Menu, BoundingRectangle:733,177,228,412",
+        "AutomationId:ChartTypeColumnInsertGallery, ClassName:NetUIAnchor, ControlType:50011, FrameworkId:Win32, Name:Insert Column or Bar Chart, LocalizedControlType:Menu Item, BoundingRectangle:733,153,40,24",
+        "AutomationId:, ClassName:NetUIChunk, ControlType:50026, FrameworkId:Win32, Name:Charts, LocalizedControlType:Group, BoundingRectangle:638,151,333,96",
+        "AutomationId:, ClassName:NetUIOrderedGroup, ControlType:50026, FrameworkId:Win32, Name:Insert, LocalizedControlType:Group, BoundingRectangle:52,149,1792,100",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50033, FrameworkId:Win32, Name:Lower Ribbon, LocalizedControlType:Pane, BoundingRectangle:48,149,1796,100",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:40,71,1840,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:Sales report.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:32,70,1856,1002"
+      ],
+      "generatedInstruction": "Select **Clustered Column** in the **2-D Column** list.",
+      "hidden": false,
+      "screenshot": "screenshot0013.jpeg",
+      "screenshotBounds": [
+        39,
+        70,
+        1842,
+        995
+      ]
+    }
+  ]
+}

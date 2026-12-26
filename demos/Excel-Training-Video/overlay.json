@@ -1,0 +1,80 @@
+{
+  "cover": {
+    "seconds": 4,
+    "title": "Step Recorder",
+    "subtitle": "Turn an Excel task into a step-by-step guide",
+    "meta": "Basic training",
+    "logo": null,
+    "logo_alt": "Organisation logo",
+    "wordmark": []
+  },
+  "chapter_seconds": 4.6,
+  "chapters": [
+    {
+      "beat": "new",
+      "index": "01",
+      "label": "Start a recording"
+    },
+    {
+      "beat": "from-web",
+      "index": "02",
+      "label": "Get the data"
+    },
+    {
+      "beat": "pivot",
+      "index": "03",
+      "label": "Summarize and chart"
+    },
+    {
+      "beat": "stop",
+      "index": "04",
+      "label": "Share the guide"
+    }
+  ],
+  "recap": {
+    "beat": "recap",
+    "items": [
+      [
+        "Start a recording",
+        "start"
+      ],
+      [
+        "Do the task",
+        "task"
+      ],
+      [
+        "Explain why",
+        "explain"
+      ],
+      [
+        "Stop, and share the guide",
+        "stop"
+      ]
+    ],
+    "title": "Recap"
+  },
+  "signoff": {
+    "lines": [
+      "Step Recorder",
+      "Record it once. Share it with everyone."
+    ],
+    "logo": null,
+    "seconds": 5,
+    "url": ""
+  },
+  "caption_chars": 34,
+  "theme": {
+    "ground": "#000000",
+    "plate": "#1F2937",
+    "accent": "#F87171",
+    "ink": "#FFFFFF",
+    "caption_bg": "rgba(255,255,255,.95)",
+    "caption_border": "#E5E7EB",
+    "caption_edge": "#DC2626",
+    "caption_idle": "#6B7280",
+    "caption_live": "#DC2626",
+    "caption_done": "#111827",
+    "caption_shadow": "rgba(0,0,0,.18)",
+    "signoff_bg": null
+  }
+}

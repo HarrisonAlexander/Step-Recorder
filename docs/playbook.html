@@ -1,0 +1,452 @@
+<title>Step Recorder Playbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a sticky table of contents beside one reading column; recipes are numbered because they are procedures. */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --fg: #1b1f27;
+  --muted: #5b6472;
+  --line: #dde1e8;
+  --accent: #c8302c;        /* the Record button */
+  --accent-soft: #fbe9e8;
+  --ok: #1d7a4a;
+  --ok-soft: #e3f3ea;
+  --code-bg: #eef0f4;
+  --key-bg: #ffffff;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", Consolas, "Cascadia Mono", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12151b; --surface: #1a1e26; --fg: #e6e9ef; --muted: #9aa3b2; --line: #2c323d;
+    --accent: #ff6b60; --accent-soft: #3a1d1c; --ok: #5fd197; --ok-soft: #173326;
+    --code-bg: #232833; --key-bg: #2a303c; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12151b; --surface: #1a1e26; --fg: #e6e9ef; --muted: #9aa3b2; --line: #2c323d;
+  --accent: #ff6b60; --accent-soft: #3a1d1c; --ok: #5fd197; --ok-soft: #173326;
+  --code-bg: #232833; --key-bg: #2a303c; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font: 17px/1.6 var(--body); margin: 0; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-inline: 24px; padding-block: 0 80px;
+  display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 56px; }
+@media (max-width: 860px) { .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; padding-inline: 16px; } nav.toc { display: none; } }
+
+nav.toc { position: sticky; top: env(safe-area-inset-top, 0px); align-self: start; padding-top: 48px; font-size: 14.5px; }
+nav.toc p { font: 600 11.5px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+nav.toc a { display: block; color: var(--muted); text-decoration: none; padding: 5px 0 5px 12px; border-left: 2px solid var(--line); }
+nav.toc a:hover, nav.toc a:focus-visible { color: var(--fg); border-left-color: var(--accent); outline: none; }
+
+main { min-width: 0; max-width: 760px; }
+header.hero { padding-top: 56px; padding-bottom: 8px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font: 600 12px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.eyebrow::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; line-height: 1.15; }
+h1 { font-size: clamp(36px, 6vw, 54px); font-weight: 700; margin: 18px 0 16px; letter-spacing: -.01em; }
+.lede { font-size: 20px; color: var(--muted); margin: 0; max-width: 62ch; }
+h2 { font-size: 30px; font-weight: 700; margin: 72px 0 12px; padding-top: 8px; scroll-margin-top: 24px; }
+h3 { font-size: 20px; font-weight: 500; margin: 32px 0 6px; }
+p, li { max-width: 68ch; }
+a { color: var(--accent); }
+code, kbd, pre { font-family: var(--mono); font-size: .86em; }
+code { background: var(--code-bg); padding: 1px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+pre { background: var(--code-bg); padding: 14px 16px; border-radius: 8px; overflow-x: auto; line-height: 1.5; margin: 14px 0; }
+pre code { background: none; padding: 0; }
+kbd { background: var(--key-bg); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0 6px; font-size: .8em; white-space: nowrap; }
+.muted { color: var(--muted); }
+
+/* The specimen: one step exactly as Guide.html lays it out */
+.specimen { margin: 36px 0 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 16px; }
+.specimen .n { grid-row: span 3; width: 38px; height: 38px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font: 700 17px var(--display); }
+.specimen .instr { font-size: 18px; margin: 4px 0 0; }
+.specimen blockquote { margin: 6px 0 0; padding-left: 12px; border-left: 3px solid var(--line); color: var(--muted); font-style: italic; }
+.specimen .meta { font: 12.5px/1.5 var(--mono); color: var(--muted); margin-top: 8px; overflow-wrap: anywhere; }
+.caption { font-size: 14px; color: var(--muted); margin: 6px 0 0; }
+
+/* Three ways in */
+.ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+@media (max-width: 720px) { .ways { grid-template-columns: minmax(0, 1fr); } }
+.way { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; min-width: 0; }
+.way h3 { margin: 0 0 4px; font-size: 18px; }
+.way p { margin: 0 0 10px; font-size: 15.5px; color: var(--muted); }
+.way code { font-size: 12.5px; }
+
+/* Tables */
+.table { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 15.5px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: none; }
+th { font: 600 12px/1.3 var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+td:first-child { white-space: nowrap; }
+
+/* Use cases */
+.uses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; margin-top: 12px; }
+@media (max-width: 720px) { .uses { grid-template-columns: minmax(0, 1fr); } }
+.use { padding: 16px 0; border-top: 1px solid var(--line); min-width: 0; }
+.use h3 { margin: 0 0 4px; font-size: 18px; }
+.use p { margin: 0; font-size: 15.5px; }
+.use .out { display: block; margin-top: 6px; font: 12.5px/1.4 var(--mono); color: var(--muted); }
+
+/* Recipes */
+.recipe { margin-top: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 4px 22px 18px; }
+.recipe h3 { margin-top: 18px; }
+.recipe .for { margin: 0 0 8px; color: var(--muted); font-size: 15.5px; }
+.recipe ol { padding-left: 22px; margin: 8px 0 0; }
+.recipe li { margin: 6px 0; }
+.say { display: block; margin: 6px 0; padding: 8px 12px; border-radius: 8px; background: var(--ok-soft); color: var(--fg); font-style: italic; }
+.say::before { content: "Ask Claude: "; font-style: normal; font-weight: 600; color: var(--ok); }
+
+.note { margin: 18px 0; padding: 12px 16px; border-radius: 8px; background: var(--accent-soft); font-size: 15.5px; }
+.note strong { color: var(--accent); }
+ul.tight li { margin: 4px 0; }
+footer { margin-top: 72px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Contents">
+  <p>Contents</p>
+  <a href="#what">What it is</a>
+  <a href="#ways">Three ways to use it</a>
+  <a href="#outputs">What a recording gives you</a>
+  <a href="#uses">What you can do with it</a>
+  <a href="#transfer">Knowledge transfer</a>
+  <a href="#recipes">Recipes</a>
+  <a href="#settings">Settings</a>
+  <a href="#privacy">Privacy</a>
+  <a href="#limits">Limits</a>
+  <a href="#reference">Command reference</a>
+  <a href="#files">Where things live</a>
+</nav>
+
+<main>
+<header class="hero">
+  <span class="eyebrow">Playbook</span>
+  <h1>Step Recorder: record a task once, reuse it everywhere</h1>
+  <p class="lede">Do a task in any Windows application while Step Recorder watches. It produces a step-by-step guide with focused screenshots, your spoken narration, a storyboard for a tutorial video, and a draft agent skill that can repeat the task.</p>
+
+  <div class="specimen" aria-label="Example step from a generated guide">
+    <div class="n">4</div>
+    <p class="instr">On the <strong>Insert</strong> tab, click <strong>Insert Column or Bar Chart</strong>, then choose <strong>Clustered Column</strong>.</p>
+    <blockquote>"Column charts are easiest to read for month-by-month numbers."</blockquote>
+    <div class="meta">Button · AutomationId ChartTypeColumnInsertGallery · EXCEL.EXE · 0:21</div>
+  </div>
+  <p class="caption">One step as it appears in a generated guide: the instruction, the narration you spoke at that moment, and the control's identity that an agent can use to find it again.</p>
+</header>
+
+<section>
+<h2 id="what">What it is</h2>
+<p>Step Recorder is a standalone rebuild of Windows Steps Recorder (<code>psr.exe</code>), which Microsoft is phasing out. Like the original, it hooks the mouse and keyboard, asks Windows UI Automation which control is under the cursor, and screenshots each step. It then goes further:</p>
+<ul class="tight">
+  <li>Screenshots focus on the application window, including its open menus, with the clicked control outlined.</li>
+  <li>Click screenshots are taken before the application reacts, so a menu click shows the open menu.</li>
+  <li>Every step gets a plain-English instruction, not just "User left click on…".</li>
+  <li>Optional microphone narration is transcribed on your machine and attached to the step you were talking about.</li>
+  <li>Each recording can become a guide, a video storyboard or a draft Claude skill.</li>
+  <li>Everything is one program, <code>steprec.exe</code>, that a person can use from a tray app and an agent can drive from the command line (every command prints JSON).</li>
+</ul>
+<p>The point: capture how work is actually done in an application, once, and turn it into training, documentation, automation, or an understanding of how people work.</p>
+</section>
+
+<section>
+<h2 id="ways">Three ways to use it</h2>
+<div class="ways">
+  <div class="way">
+    <h3>The app</h3>
+    <p>For people recording themselves. Tray icon, a floating toolbar while recording, and a library of past recordings.</p>
+    <code>Start menu → Step Recorder</code><br>
+    <code>app\Step Recorder.cmd</code>
+  </div>
+  <div class="way">
+    <h3>Claude, through the skill</h3>
+    <p>Ask in plain words. Claude opens the app for you, or records while it drives an application itself, then builds the guide, storyboard or skill.</p>
+    <code>"I'll show you how I…"</code>
+  </div>
+  <div class="way">
+    <h3>The command line</h3>
+    <p>For scripts and automation. Start, comment, pause, stop; every command prints one JSON object.</p>
+    <code>steprec start --output C:\rec</code><br>
+    <code>steprec stop</code>
+  </div>
+</div>
+
+<h3>Recording in the app</h3>
+<ol>
+  <li>Open <strong>Step Recorder</strong>. Type a title such as "How to submit an expense report".</li>
+  <li>Tick <strong>Narrate with microphone</strong> if you want to talk as you go, and <strong>Record typed text</strong> if the guide must say what to type.</li>
+  <li>Press <strong>Record</strong> and do the task. Rest the cursor on each control for a moment before clicking.</li>
+  <li>Use the toolbar: <strong>Pause</strong>, <strong>Mic</strong> on or off, <strong>Comment</strong> to add a note, <strong>Stop</strong> to finish.</li>
+  <li>The guide opens. The recording is in the library, where you can make a storyboard or a skill from it.</li>
+</ol>
+<p class="muted">Two copies exist: the skill's copy (Start menu, desktop shortcut, the one Claude uses) and the standalone copy in <code>app\</code> for testing, which has its own settings and runs beside the other.</p>
+</section>
+
+<section>
+<h2 id="outputs">What a recording gives you</h2>
+<div class="table"><table>
+  <thead><tr><th>File</th><th>What it is</th><th>Use it for</th></tr></thead>
+  <tbody>
+    <tr><td><code>Guide.html</code></td><td>Title, "before you start", numbered instructions, a focused screenshot and close-up per step, tables for data typed into grids, narration quotes, notes.</td><td>Training, SOPs, sharing, printing to PDF</td></tr>
+    <tr><td><code>steps.json</code></td><td>Every step: instruction, action, keys, window, process, control name, type, AutomationId, bounds, full UI Automation ancestry.</td><td>Analysis, editing the guide, automation</td></tr>
+    <tr><td><code>Storyboard.html</code><br><code>storyboard.json</code></td><td>One shot per step: frame, on-screen action, voiceover, caption, camera move, timing, zoom rectangle and cursor position.</td><td>Planning or generating a tutorial video</td></tr>
+    <tr><td><code>skill\&lt;name&gt;\SKILL.md</code></td><td>Draft skill: procedure, data, narration, notes, a table of controls by AutomationId and Name, checks, reference screenshots.</td><td>Teaching Claude to repeat the task</td></tr>
+    <tr><td><code>narration.wav</code><br><code>narration.vtt</code></td><td>Your recorded voice and its timed transcript, tagged with step numbers.</td><td>Subtitles, voiceover, context</td></tr>
+    <tr><td><code>Recording.mht</code><br><code>RecordingXML.xml</code></td><td>The original psr formats.</td><td>Tools that expect Steps Recorder output</td></tr>
+    <tr><td><code>screenshots\</code></td><td>One image per step (plus <code>full\</code> with whole-screen capture).</td><td>Slides, docs, tickets</td></tr>
+  </tbody>
+</table></div>
+</section>
+
+<section>
+<h2 id="uses">What you can do with it</h2>
+<div class="uses">
+  <div class="use"><h3>Training material</h3><p>Record an expert doing the task with narration; hand out the guide and use the storyboard to make a short video.</p><span class="out">Guide.html · Storyboard.html</span></div>
+  <div class="use"><h3>Standard operating procedures</h3><p>Turn "how we do month-end close" into a numbered, screenshot-backed procedure that stays accurate because it came from a real run.</p><span class="out">Guide.html · PDF</span></div>
+  <div class="use"><h3>Agent skills from demonstrations</h3><p>Show Claude a task once. The skill draft knows each control by its AutomationId, so an agent can find the same buttons and fields.</p><span class="out">SKILL.md · steps.json</span></div>
+  <div class="use"><h3>Understanding how people work</h3><p>Record several people doing the same task and compare step counts, detours, shortcuts and where they hesitate, before redesigning a process or a screen.</p><span class="out">steps.json · narration</span></div>
+  <div class="use"><h3>Bug reports and support tickets</h3><p>Capture exactly what led to an error, with comments at the point it went wrong. Developers get screenshots and the control tree.</p><span class="out">Recording.zip · steps.json</span></div>
+  <div class="use"><h3>Onboarding and knowledge capture</h3><p>Record the person who knows the old system before they move on. Narration keeps the "why" next to the "what".</p><span class="out">Guide.html · narration.vtt</span></div>
+  <div class="use"><h3>Tutorial and marketing videos</h3><p>The storyboard gives shots, voiceover, captions and camera moves, with zoom targets normalized for 16:9 video tools.</p><span class="out">storyboard.json</span></div>
+  <div class="use"><h3>UI test scripts</h3><p>AutomationId, ClassName and the ancestry of each control are what UI Automation, pywinauto, FlaUI and WinAppDriver selectors need.</p><span class="out">steps.json · uiaStack</span></div>
+  <div class="use"><h3>Auditing an agent's automation</h3><p>Record while Claude or a script drives an app. The recording is an independent, visual log of every click and keystroke it sent.</p><span class="out">Guide.html · steps.json</span></div>
+  <div class="use"><h3>Compliance evidence</h3><p>Show that a control (an approval, a configuration change) was performed and how, with timestamps and screenshots.</p><span class="out">Recording.mht · Guide.html</span></div>
+</div>
+</section>
+
+<section>
+<h2 id="transfer">Knowledge transfer: from one expert to a trained team</h2>
+<p>A recording captures what an expert clicks. These recipes add why they click it, and turn it into material people learn from and are tested on.</p>
+
+<div class="recipe">
+  <h3>A. Capture an expert's know-how</h3>
+  <p class="for">For: handovers, retirements, onboarding, "only Sam knows how to do this".</p>
+  <ol>
+    <li>Record with <strong>Narrate with microphone</strong> on, and ask the expert to talk while working.</li>
+    <li>After any choice (a drop-down, an option, a check box), the toolbar's <strong>Why…</strong> button turns amber. Pressing it attaches the reason to that step. <strong>Decision…</strong> marks a decision point and what to consider.</li>
+    <li>Run <strong>Enhance with AI</strong> in the Studio (or <code>steprec enhance</code>). The AI you picked in Settings (Claude or ChatGPT, by subscription or API key) rewrites unclear steps and adds the result to expect, pitfalls, a summary, prerequisites, a glossary, common mistakes and inputs. It also suggests screenshot areas to redact. Nothing a person wrote is overwritten.</li>
+    <li>Review in the Studio. Accept or remove redactions, fix wording, and drag steps into order.</li>
+  </ol>
+  <span class="say">Record me doing the month-end close and capture why I do each step.</span>
+</div>
+
+<div class="recipe">
+  <h3>B. Training with a quiz, in or out of an LMS</h3>
+  <p class="for">For: courses, certification, compliance training.</p>
+  <ol>
+    <li><strong>Publish → Training module</strong> (<code>steprec train</code>) writes <code>Training.html</code>. It has a Learn mode with the control highlighted, a quiz (click the right spot on the screen, pick the next step, put steps in order, explain why) and flashcards.</li>
+    <li><strong>Publish → SCORM package</strong> (<code>--scorm</code>) makes a zip for your LMS that reports the score and pass/fail. The default pass mark is 80% (<code>--pass</code>).</li>
+    <li><strong>Publish → Video</strong> (<code>steprec video</code>) renders a narrated <code>Tutorial.mp4</code> from the same steps.</li>
+  </ol>
+</div>
+
+<div class="recipe">
+  <h3>C. Hands-on practice and assessment</h3>
+  <p class="for">For: proving someone can do it, not just that they read it.</p>
+  <ol>
+    <li><strong>Practice</strong> (<code>steprec practice</code>) opens a coach panel and outlines the next control in the real application. It moves on when the learner does the step, and says so when they do something else.</li>
+    <li><strong>Practice and score</strong> (<code>--assess</code>) records the attempt and opens <code>Assessment.html</code>: the score, steps done, done out of order, missed and extra, and the time taken.</li>
+    <li><code>steprec assess &lt;reference&gt; &lt;attempt&gt;</code> scores any recording against the reference.</li>
+  </ol>
+</div>
+
+<div class="recipe">
+  <h3>D. Keep procedures current</h3>
+  <p class="for">For: after application updates.</p>
+  <ol>
+    <li><code>steprec verify</code>, with the application open, checks that each control can still be found and flags a new application version.</li>
+    <li><code>steprec replay --dry-run</code> checks a skill's controls. Without <code>--dry-run</code>, replay runs the procedure with real input, taking inputs with <code>--param name=value</code>. Esc stops it. A full run marks the recording or skill as verified.</li>
+    <li><code>steprec merge</code> combines several people's recordings into one procedure, with "only when" variants.</li>
+    <li><code>steprec search</code> (or the Studio's search box, then Enter) finds any step, reason or note across every recording.</li>
+  </ol>
+</div>
+
+<div class="recipe">
+  <h3>E. Share it as documentation</h3>
+  <p class="for">For: wikis, SharePoint, Confluence, repositories.</p>
+  <ol>
+    <li><code>steprec export --format md</code> writes <code>Guide.md</code> and <code>guide-images/</code>, with redactions applied.</li>
+    <li><code>steprec redact --burn</code> writes redactions into the screenshot files themselves before you share the folder.</li>
+  </ol>
+</div>
+
+<h2 id="recipes">Recipes</h2>
+<p>Each recipe is a complete path from nothing to a result. The green lines are things you can say to Claude when the skill is installed.</p>
+
+<div class="recipe">
+  <h3>1. Write a how-to guide from your own demonstration</h3>
+  <p class="for">For: training, SOPs, documentation.</p>
+  <span class="say">I'll show you how I submit an expense report. Record it.</span>
+  <ol>
+    <li>Claude opens Step Recorder with the title filled in. Press <strong>Record</strong>, do the task, press <strong>Stop</strong>.</li>
+    <li>Tell Claude you're done. It reads <code>steps.json</code> and the screenshots.</li>
+    <li>Ask it to tighten the wording: it sets <code>instruction</code> on vague steps, hides noise with <code>"hidden": true</code>, and rebuilds the guide with <code>steprec guide</code>.</li>
+    <li>Open <code>Guide.html</code> and print to PDF if you need a document.</li>
+  </ol>
+</div>
+
+<div class="recipe">
+  <h3>2. Narrated training with a video storyboard</h3>
+  <p class="for">For: tutorial videos and courses.</p>
+  <ol>
+    <li>In the app, tick <strong>Narrate with microphone</strong> and record, explaining what you do and why.</li>
+    <li>On Stop, the narration is transcribed locally and each sentence lands on the step it describes.</li>
+    <li>In the library, select the recording and press <strong>Make storyboard</strong>.</li>
+    <li>Use <code>Storyboard.html</code> to plan the edit, or give <code>storyboard.json</code> to a video tool: it has the voiceover, captions, zoom targets and cursor path for every shot.</li>
+  </ol>
+  <span class="say">Make a storyboard from my last recording and tighten the voiceover for a 60-second video.</span>
+</div>
+
+<div class="recipe">
+  <h3>3. Turn a recording into a Claude skill</h3>
+  <p class="for">For: teaching an agent a task you do by hand.</p>
+  <ol>
+    <li>Record the task once with <strong>Record typed text</strong> on, so the values you entered are captured.</li>
+    <li>In the library press <strong>Make skill…</strong>, give it a name, and choose whether to install it.</li>
+    <li>Ask Claude to generalize the draft: recorded values become inputs, checks and failure handling are added, and the description is tuned so it triggers at the right time.</li>
+    <li>Try it: ask Claude to do the task. Record that run too, and compare it with your original.</li>
+  </ol>
+  <span class="say">Turn my "monthly sales chart" recording into a skill that takes the data range as an input.</span>
+</div>
+
+<div class="recipe">
+  <h3>4. Let Claude drive and document the result</h3>
+  <p class="for">For: demos, repeatable guides, checking automation.</p>
+  <span class="say">Open Excel, enter some sample sales data, make a column chart, and record it as a guide.</span>
+  <ol>
+    <li>Claude starts a recording, drives the application, and adds comments at milestones.</li>
+    <li>It stops the recording and gives you the guide.</li>
+    <li>Keep your hands off the mouse and keyboard while it runs; your input would be recorded too.</li>
+  </ol>
+</div>
+
+<div class="recipe">
+  <h3>5. Compare how different people do the same task</h3>
+  <p class="for">For: process improvement, UX research.</p>
+  <ol>
+    <li>Have each person record the same task with the same title. Narration helps: ask them to think aloud.</li>
+    <li>Give Claude the recordings from the library.</li>
+  </ol>
+  <span class="say">Compare these three recordings of "create a purchase order". Where do people take different paths, and which steps cause hesitation?</span>
+</div>
+
+<div class="recipe">
+  <h3>6. Capture a bug for a developer</h3>
+  <p class="for">For: support and QA.</p>
+  <pre><code>steprec start --output C:\tickets\INC-4211.zip --pid 9180
+steprec comment "Clicking Save here shows 'Access denied'"
+steprec stop</code></pre>
+  <p><code>--pid</code> limits recording to one application. The zip opens like a psr recording, and <code>steps.json</code> inside it names every control involved.</p>
+</div>
+
+<div class="recipe">
+  <h3>7. Add narration recorded on another device</h3>
+  <p class="for">For: when the PC has no microphone.</p>
+  <pre><code>steprec narrate C:\rec\task --audio-file phone-memo.m4a --offset 3.5</code></pre>
+  <p><code>--offset</code> is how many seconds after the recording started your audio begins.</p>
+</div>
+</section>
+
+<section>
+<h2 id="settings">Settings</h2>
+<p>Every copy of <code>steprec.exe</code> reads a settings file, JSON with <code>//</code> comments, from the first of these that exists:</p>
+<ol>
+  <li>the path in the <code>STEPREC_SETTINGS</code> environment variable</li>
+  <li><code>steprec.settings.json</code> next to the exe (the standalone <code>app\</code> folder has one)</li>
+  <li><code>%APPDATA%\StepRecorder\settings.json</code></li>
+</ol>
+<p>Open it from the app's <strong>Settings…</strong> button or the tray menu. Changes apply to the next recording. Command-line flags always override it.</p>
+<div class="table"><table>
+  <thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>recordingsFolder</code></td><td>Documents\Step Recordings</td><td>Where the app saves new recordings</td></tr>
+    <tr><td><code>libraryFile</code></td><td>%LOCALAPPDATA%\…\library.json</td><td>The list of past recordings; give a test copy its own</td></tr>
+    <tr><td><code>session</code></td><td>default</td><td>Which recording session the app controls; different sessions run side by side</td></tr>
+    <tr><td><code>capture</code></td><td>window</td><td><code>window</code>, <code>screen</code> or <code>both</code></td></tr>
+    <tr><td><code>recordText</code></td><td>false</td><td>Record what is typed</td></tr>
+    <tr><td><code>narrate</code></td><td>false</td><td>Microphone on when recording starts</td></tr>
+    <tr><td><code>transcriber</code></td><td>local</td><td><code>local</code> (built in), <code>python</code> (faster-whisper), <code>openai</code> or <code>none</code></td></tr>
+    <tr><td><code>whisperModel</code></td><td>base</td><td><code>small</code> is more accurate and slower</td></tr>
+    <tr><td><code>python</code></td><td>python on PATH</td><td>Only for <code>python</code> transcription: a Python with faster-whisper installed</td></tr>
+    <tr><td><code>imageFormat</code>, <code>jpegQuality</code></td><td>jpeg, 80</td><td>Screenshot format</td></tr>
+    <tr><td><code>highlight</code></td><td>true</td><td>Outline the clicked control</td></tr>
+    <tr><td><code>preClickScreenshots</code></td><td>true</td><td>Capture before the app reacts to a click</td></tr>
+    <tr><td><code>openGuideWhenDone</code>, <code>showToolbar</code></td><td>true, true</td><td>App behaviour</td></tr>
+  </tbody>
+</table></div>
+<pre><code>steprec settings                 # which file is in use, and the effective values
+steprec settings init --user     # write the commented template to %APPDATA%
+steprec settings edit            # open it in Notepad</code></pre>
+</section>
+
+<section>
+<h2 id="privacy">Privacy</h2>
+<ul class="tight">
+  <li>Nothing is recorded until someone presses Record or asks for a recording.</li>
+  <li>Typed text is off by default; keys show as <kbd>Ctrl+S</kbd> or "[12 characters]". Password fields are never read, even with typed text on.</li>
+  <li>The microphone is off by default and can be toggled at any time from the toolbar.</li>
+  <li>Transcription runs on your machine. Audio goes to OpenAI only if you choose <code>--transcriber openai</code>.</li>
+  <li>Window screenshots show only the application in use, but anything visible inside it is captured. Close sensitive content first, and review screenshots before sharing a guide.</li>
+  <li>Step Recorder never records its own window or toolbar.</li>
+</ul>
+</section>
+
+<section>
+<h2 id="limits">Limits</h2>
+<ul class="tight">
+  <li>Applications running as administrator are invisible to a non-elevated recorder, as with psr. Run it elevated to record them.</li>
+  <li>Controls are identified best when the cursor rests briefly before a click. Very fast clicks fall back to a lookup afterwards.</li>
+  <li>Instructions are generated in English. Custom-drawn controls without names become "the highlighted area of the window"; rewrite those in <code>steps.json</code>.</li>
+  <li>Narration is matched to steps by timing and can be misheard, so check it. Click a step's narration in the Studio to retype it, then save.</li>
+  <li>The first narrated recording downloads the speech model (148 MB for <code>base</code>). Nothing else needs installing. For PCs without internet, put <code>ggml-base.bin</code> in a <code>models</code> folder next to <code>steprec.exe</code>.</li>
+  <li>A running copy locks its exe. Exit the app from the tray before rebuilding or reinstalling.</li>
+  <li>Needs the .NET 9 Desktop Runtime.</li>
+</ul>
+</section>
+
+<section>
+<h2 id="reference">Command reference</h2>
+<pre><code>steprec app                              tray app, toolbar and library
+steprec start --output &lt;dir|zip&gt; [options]   record in the background
+steprec comment "text"                   add a note step with a screenshot
+steprec mic on|off                       narration on or off mid-recording
+steprec pause | resume | status
+steprec stop                             write everything; prints the step list
+steprec guide &lt;recording&gt;                rebuild Guide.html after editing steps.json
+steprec storyboard &lt;recording&gt;           Storyboard.html + storyboard.json
+steprec skill &lt;recording&gt; [--name n] [--install]   draft SKILL.md
+steprec narrate &lt;recording&gt; --audio-file f [--offset s]
+steprec library [add &lt;recording&gt;]       list past recordings
+steprec settings [init | edit]
+steprec install-shortcuts                Start menu and desktop shortcuts
+
+Options: --title  --capture window|screen|both  --record-text  --audio
+         --pid N  --session name  --transcriber local|python|openai|none  --whisper-model size
+         --duration sec  --max-steps n  --no-pre-click  --format png  --quality n
+psr syntax works too: steprec /start /output x.zip /sc 0 /maxsc 25 /recordpid N, then /stop</code></pre>
+</section>
+
+<section>
+<h2 id="files">Where things live</h2>
+<div class="table"><table>
+  <thead><tr><th>Path</th><th>What</th></tr></thead>
+  <tbody>
+    <tr><td><code>~\.claude\skills\step-recorder\</code></td><td>The installed skill: <code>SKILL.md</code> and <code>bin\steprec.exe</code></td></tr>
+    <tr><td><code>app\</code></td><td>Standalone app with its own settings and launcher</td></tr>
+    <tr><td><code>src\StepRecorder\</code></td><td>C# source</td></tr>
+    <tr><td><code>build.ps1</code></td><td>Builds into <code>app\</code> and the skill; <code>-Install</code> installs the skill</td></tr>
+    <tr><td><code>demos\</code></td><td>the demo recording, the films and their build scripts</td></tr>
+    <tr><td><code>Documents\Step Recordings\</code></td><td>Recordings made from the app</td></tr>
+  </tbody>
+</table></div>
+</section>
+
+<footer>Step Recorder (steprec), a standalone re-implementation of Windows Steps Recorder. Project folder: psr-Step-Recorder.</footer>
+</main>
+</div>

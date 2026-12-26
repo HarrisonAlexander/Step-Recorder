@@ -1,0 +1,39 @@
+// Step Recorder settings. JSON with // comments; delete a line to use its default.
+// Command-line flags override these. Edits apply to the next recording.
+{
+  // Where the app saves new recordings (%ENVIRONMENT% variables work).
+  "recordingsFolder": "%USERPROFILE%\\Documents\\Step Recordings",
+  // The list of past recordings shown in the library.
+  "libraryFile": "%LOCALAPPDATA%\\StepRecorder\\library.json",
+  // Session the app controls. Use a different one to run a second copy side by side.
+  "session": "standalone",
+
+  // Screenshots: "window" (the app being used), "screen" (the monitor) or "both".
+  "capture": "window",
+  // Record what is typed (needed when the guide must say what to type). Passwords are never read.
+  "recordText": false,
+  // Turn the microphone on when a recording starts.
+  "narrate": false,
+  // Transcription: "local" (built-in Whisper, audio stays here), "python" (faster-whisper, audio stays
+  // here), "openai" (sends audio to OpenAI), "none".
+  "transcriber": "local",
+  // tiny, base, small, medium or large-v3: larger is more accurate and slower. Downloaded once, on first use.
+  "whisperModel": "base",
+  // Only for "python": a Python that has faster-whisper installed; null uses "python" on PATH.
+  "python": null,
+
+  "imageFormat": "jpeg",
+  "jpegQuality": 80,
+  // Outline the clicked control in screenshots.
+  "highlight": true,
+  // With capture "screen": every monitor instead of the clicked one.
+  "allScreens": false,
+  // Keep only the newest N screenshots (0 = all).
+  "maxScreenshots": 0,
+  // Take click screenshots before the app reacts (shows the open menu, not the result).
+  "preClickScreenshots": true,
+
+  // App: open the guide after Stop, and show the floating toolbar while recording.
+  "openGuideWhenDone": true,
+  "showToolbar": true
+}

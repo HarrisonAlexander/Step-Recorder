@@ -1,0 +1,20 @@
+[
+  {"id": "intro", "text": "Last time, you recorded an Excel task once. Now let's put that recording to work."},
+  {"id": "open", "text": "Here it is in Step Recorder: thirteen steps, from importing the sales data to the finished chart."},
+  {"id": "publish", "text": "Open the Publish menu. Each choice turns the same recording into something different."},
+  {"id": "video", "text": "Start with Tutorial video. Pick a voiceover, and choose Make video. You don't film or edit anything."},
+  {"id": "render", "text": "It takes a minute or two, and it runs in the background, so you can keep working."},
+  {"id": "watch", "text": "When it's ready, choose Watch video. Each step is zoomed in, captioned, and read aloud."},
+  {"id": "skill", "text": "A video teaches people. An agent skill teaches an AI assistant. Go back to Publish, and choose Agent skill."},
+  {"id": "install", "text": "Give it a name, tick Install into Claude Code, and choose Make skill."},
+  {"id": "inside", "text": "The skill is a plain text file. It has every step, the reason you wrote down, and how to find each button."},
+  {"id": "blank", "text": "Now the real test. Here's a new, blank workbook, and here's Claude Code."},
+  {"id": "ask", "text": "Ask in your own words: chart the sales data from the web in this workbook."},
+  {"id": "finds", "text": "Claude recognizes the task, and opens the skill you just made."},
+  {"id": "import", "text": "Now hands off. It opens the Data tab, enters the address, and loads a thousand sales."},
+  {"id": "build", "text": "Then it builds the PivotTable, picks the same two fields, and adds the chart."},
+  {"id": "result", "text": "And there's the workbook. Food and beverages is still the highest, and Health and beauty the lowest, just like the original."},
+  {"id": "check", "text": "Always check the result, as you would with a new colleague's work."},
+  {"id": "recap", "text": "One recording: a guide to read, a video to watch, and a skill that does the work."}
+]
+

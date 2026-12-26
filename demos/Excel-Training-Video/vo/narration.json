@@ -1,0 +1,21 @@
+[
+  {"id": "intro", "text": "In this video, you'll use Step Recorder to turn an everyday Excel task into a step-by-step guide."},
+  {"id": "task", "text": "The task: bring sales data in from the web, summarize it with a PivotTable, and chart it."},
+  {"id": "new", "text": "In Step Recorder, choose New recording, and give it a title that says what the reader will learn."},
+  {"id": "typed", "text": "Tick Record typed text, so the guide can show exactly what to type. Then start recording."},
+  {"id": "toolbar", "text": "This small toolbar stays on screen while you work. From here on, just do the task."},
+  {"id": "from-web", "text": "In a blank workbook, open the Data tab, and choose From Web."},
+  {"id": "url", "text": "Enter the address of the data. This is a public practice file of supermarket sales. Then choose OK."},
+  {"id": "load", "text": "Excel shows a preview. Check that the columns look right, then choose Load."},
+  {"id": "loaded", "text": "One thousand sales arrive as a table, with the product line, city, and total for each one."},
+  {"id": "pivot", "text": "Now summarize them. On the Insert tab, choose PivotTable, and accept a new worksheet."},
+  {"id": "why", "text": "Screenshots can't explain your reasons, so add one. Choose Why, and type a short note."},
+  {"id": "fields", "text": "In the field list, tick Product line, then Total. Excel adds up the sales for each product line."},
+  {"id": "chart", "text": "With the PivotTable selected, go back to Insert, and choose a clustered column chart."},
+  {"id": "read", "text": "Now it's easy to compare. Food and beverages sold the most, and Health and beauty sold the least."},
+  {"id": "stop", "text": "The task is done, so choose Stop."},
+  {"id": "guide", "text": "Here's the guide. Every click and entry is a numbered step with a screenshot, and your reason sits beside the step it explains."},
+  {"id": "studio", "text": "To polish it, open the recording in the Studio. You can reword a step, hide one you don't need, or cover anything private."},
+  {"id": "training", "text": "Then publish it as a training module, where people learn each step and take a quiz."},
+  {"id": "recap", "text": "So: start a recording, do the task, explain why, and stop. You do the work once, and everyone else gets the guide."}
+]

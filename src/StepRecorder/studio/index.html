@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step Recorder Studio</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<div id="app" class="app">
+  <aside class="sidebar" aria-label="Recordings">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div class="brand-text"><b>Step Recorder</b><span>Studio</span></div>
+    </div>
+    <button class="btn btn-record" id="btn-new" title="Start a new recording">
+      <span class="rec-dot" aria-hidden="true"></span>New recording
+    </button>
+    <div class="search">
+      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="search" type="search" placeholder="Search recordings" aria-label="Search recordings (Enter searches inside steps)" autocomplete="off">
+      <kbd class="search-hint">Ctrl K</kbd>
+    </div>
+    <div id="search-hits" class="search-hits" hidden></div>
+    <div class="list-head"><span id="list-count">Recordings</span><button class="icon-btn" id="btn-refresh" title="Refresh" aria-label="Refresh"><svg class="icon"><use href="#i-refresh"/></svg></button></div>
+    <nav id="library" class="library" aria-label="Recording list"></nav>
+    <div class="sidebar-foot">
+      <div id="rec-status" class="rec-status" hidden>
+        <span class="pulse" aria-hidden="true"></span><span id="rec-status-text">Recording</span>
+        <button class="btn btn-sm btn-danger" id="btn-stop">Stop</button>
+      </div>
+      <button class="nav-btn" id="btn-settings"><svg class="icon"><use href="#i-gear"/></svg>Settings</button>
+    </div>
+  </aside>
+
+  <main id="main" class="main">
+    <section id="view-empty" class="view empty-view">
+      <div class="empty-card">
+        <div class="empty-art" aria-hidden="true">
+          <div class="ea-window"><i></i><i></i><i></i></div>
+          <div class="ea-cursor"></div>
+          <div class="ea-step s1">1</div><div class="ea-step s2">2</div><div class="ea-step s3">3</div>
+        </div>
+        <h1>Record a task once, reuse it everywhere</h1>
+        <p>Do the task while Step Recorder watches. Then review the steps here, add the reasons and pitfalls, hide anything private, and publish a guide, a training module, a video or an agent skill.</p>
+        <div class="empty-actions">
+          <button class="btn btn-record btn-lg" data-action="new"><span class="rec-dot"></span>New recording</button>
+        </div>
+        <p class="muted small" id="empty-hint">Or pick a recording on the left.</p>
+      </div>
+    </section>
+
+    <section id="view-editor" class="view editor-view" hidden>
+      <header class="editor-head">
+        <div class="title-row">
+          <input id="rec-title" class="title-input" aria-label="Title" placeholder="Untitled recording" spellcheck="true">
+          <div class="head-actions">
+            <span id="dirty" class="dirty" hidden>Unsaved changes</span>
+            <button class="btn btn-primary" id="btn-save" title="Save (Ctrl+S)"><svg class="icon"><use href="#i-save"/></svg>Save</button>
+            <button class="btn" id="btn-guide" title="Open Guide.html"><svg class="icon"><use href="#i-book"/></svg>Open guide</button>
+            <button class="btn" id="btn-watch" title="Play this recording's video" hidden><svg class="icon"><use href="#i-film"/></svg>Watch video</button>
+            <button class="btn btn-ai" id="btn-enhance" title="Rewrite steps, add reasons and suggest redactions. Choose the AI in Settings"><svg class="icon"><use href="#i-sparkle"/></svg>Enhance with AI</button>
+            <div class="menu-wrap">
+              <button class="btn" data-menu="publish" aria-haspopup="menu"><svg class="icon"><use href="#i-share"/></svg>Publish<svg class="icon caret"><use href="#i-caret"/></svg></button>
+              <div class="menu menu-right" id="menu-publish" role="menu" hidden>
+                <button role="menuitem" data-action="training"><svg class="icon"><use href="#i-cap"/></svg><span>Training module<small>Learn, quiz and flashcards in one page</small></span></button>
+                <button role="menuitem" data-action="scorm"><svg class="icon"><use href="#i-package"/></svg><span>SCORM package<small>For an LMS (SCORM 1.2 zip)</small></span></button>
+                <button role="menuitem" data-action="video"><svg class="icon"><use href="#i-film"/></svg><span>Tutorial video<small>MP4 with voiceover and captions</small></span></button>
+                <button role="menuitem" data-action="storyboard"><svg class="icon"><use href="#i-board"/></svg><span>Storyboard<small>Shot list for editing a video by hand</small></span></button>
+                <button role="menuitem" data-action="skill"><svg class="icon"><use href="#i-puzzle"/></svg><span>Agent skill…<small>SKILL.md and a replayable procedure</small></span></button>
+                <button role="menuitem" data-action="markdown"><svg class="icon"><use href="#i-doc"/></svg><span>Markdown<small>Guide.md for wikis and docs</small></span></button>
+              </div>
+            </div>
+            <div class="menu-wrap">
+              <button class="btn btn-icon" data-menu="more" aria-haspopup="menu" aria-label="More actions" title="More"><svg class="icon"><use href="#i-dots"/></svg></button>
+              <div class="menu menu-right" id="menu-more" role="menu" hidden>
+                <button role="menuitem" data-action="practice"><svg class="icon"><use href="#i-target"/></svg><span>Practice<small>Coach someone through it in the real app</small></span></button>
+                <button role="menuitem" data-action="practice-assess"><svg class="icon"><use href="#i-check"/></svg><span>Practice and score<small>Record the attempt and grade it</small></span></button>
+                <button role="menuitem" data-action="assess"><svg class="icon"><use href="#i-compare"/></svg><span>Compare an attempt…<small>Score another recording against this one</small></span></button>
+                <button role="menuitem" data-action="merge"><svg class="icon"><use href="#i-merge"/></svg><span>Merge recordings…<small>Combine runs into one procedure with variants</small></span></button>
+                <button role="menuitem" data-action="verify"><svg class="icon"><use href="#i-shield"/></svg><span>Check against the app<small>Are the controls still there?</small></span></button>
+                <hr>
+                <button role="menuitem" data-action="burn"><svg class="icon"><use href="#i-flame"/></svg><span>Apply redactions permanently…</span></button>
+                <button role="menuitem" data-action="folder"><svg class="icon"><use href="#i-folder"/></svg><span>Open folder</span></button>
+                <button role="menuitem" data-action="delete" class="danger"><svg class="icon"><use href="#i-trash"/></svg><span>Delete recording…</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="meta-row">
+          <span id="rec-meta" class="muted"></span>
+          <span id="rec-badges" class="badges"></span>
+        </div>
+        <div class="tabs" role="tablist">
+          <button role="tab" class="tab active" data-tab="steps" aria-selected="true">Steps <span id="tab-steps-count" class="count"></span></button>
+          <button role="tab" class="tab" data-tab="overview" aria-selected="false">Overview &amp; knowledge</button>
+        </div>
+      </header>
+      <div id="tab-steps" class="tab-body"><ol id="steps" class="steps"></ol></div>
+      <div id="tab-overview" class="tab-body" hidden></div>
+    </section>
+
+    <section id="view-settings" class="view settings-view" hidden></section>
+  </main>
+</div>
+
+<div id="modal-root"></div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<div id="lightbox" class="lightbox" hidden></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3h11l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M7 3v5h8V3M7 21v-7h10v7"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></symbol>
+    <symbol id="i-caret" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="1"/><rect x="13" y="4" width="8" height="7" rx="1"/><rect x="3" y="14" width="8" height="6" rx="1"/><path d="M14 16h7M14 19h5"/></symbol>
+    <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M10 3h4v3a2 2 0 1 0 4 0V3h3v7h-3a2 2 0 1 0 0 4h3v7h-7v-3a2 2 0 1 0-4 0v3H3v-7h3a2 2 0 1 0 0-4H3V3z"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><path d="M8 3v18M16 3v18M3 8h5M16 16h5M3 16h5M16 8h5"/></symbol>
+    <symbol id="i-merge" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 7v10M6 7c0 5 6 5 10 5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4 0 7-2.7 7-6.7 0-3.3-2-5.3-3.5-7.3-.4 2-1.5 3-2.5 3 0-3-1-6-4-8 .5 3-3 5.5-3 10.3C6 19.3 8 22 12 22z"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+    <symbol id="i-grip" viewBox="0 0 24 24"><circle cx="9" cy="6" r="1.2"/><circle cx="15" cy="6" r="1.2"/><circle cx="9" cy="12" r="1.2"/><circle cx="15" cy="12" r="1.2"/><circle cx="9" cy="18" r="1.2"/><circle cx="15" cy="18" r="1.2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 5.1A9.7 9.7 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.9 8.4 2 12 2 12s3.6 7 10 7c1.7 0 3.2-.5 4.5-1.2M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+    <symbol id="i-join" viewBox="0 0 24 24"><path d="M12 4v6M8 7l4 4 4-4M12 20v-6M8 17l4-4 4 4"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z"/></symbol>
+    <symbol id="i-redact" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h4M7 14h10" stroke-width="3"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M10 5h9v9"/></symbol>
+    <symbol id="i-label" viewBox="0 0 24 24"><path d="M3 12V5a2 2 0 0 1 2-2h7l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.4"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M4 4h16v12l-4 4H4z"/><path d="M16 20v-4h4M8 9h8M8 13h5"/></symbol>
+    <symbol id="i-wand" viewBox="0 0 24 24"><path d="M15 4V2M15 10V8M11 6h2M17 6h2M4 20 14 10"/></symbol>
+  </defs>
+</svg>
+<script src="studio.js"></script>
+</body>
+</html>

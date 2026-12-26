@@ -1,0 +1,14 @@
+import { open, REC } from './studio.mjs'; import { pathToFileURL } from 'node:url'; import fs from 'node:fs';
+const zz = ms => new Promise(r => setTimeout(r, ms));
+const { b } = await open({ empty: true }); const q = await b.newPage(); await q.setViewport({ width: 1600, height: 1000, deviceScaleFactor: 2 });
+await q.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+await q.evaluateOnNewDocument(() => { let s = 7; Math.random = () => (s = (s * 16807) % 2147483647) / 2147483647; });
+await q.goto(pathToFileURL(`${REC}/Training.html`).href); await zz(800);
+await q.evaluate(() => [...document.querySelectorAll('button')].find(b => b.innerText === 'Take the quiz').click()); await zz(1000);
+const r = await q.evaluate(() => { const i = [...document.querySelectorAll('#quiz img')][0].getBoundingClientRect(); return { x: i.x, y: i.y, w: i.width, h: i.height }; });
+const c = { x: r.x + r.w * .2168, y: r.y + r.h * .065 };
+await q.screenshot({ path: 'public/tex/quiz0.png' });
+await q.mouse.click(c.x, c.y); await zz(800); await q.mouse.move(5, 5); await zz(300);
+await q.screenshot({ path: 'public/tex/quiz1.png' });
+const L = JSON.parse(fs.readFileSync('src/layout.json')); L.quiz = { img: r, click: c }; fs.writeFileSync('src/layout.json', JSON.stringify(L, null, 1)); console.log(L.quiz, await q.evaluate(() => scrollY + document.querySelector('#quiz').innerText));
+await b.close();

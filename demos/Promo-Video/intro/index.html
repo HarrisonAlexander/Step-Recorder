@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>Step Recorder promo intro</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+  @font-face { font-family: "SegVar"; src: local("Segoe UI Variable Display"), local("Segoe UI Variable"), local("Segoe UI"); font-weight: 100 900; }
+  @font-face { font-family: "CascMono"; src: local("Cascadia Mono"), local("Consolas"); font-weight: 200 700; }
+  :root { --bg: #111318; --panel: #181b22; --side: #14161c; --line: #2a2f3a; --ink: #e8eaef; --ink2: #c5cad4; --muted: #949bab; --accent: #4c8dff; --rec: #dc2626; }
+  * { margin: 0; box-sizing: border-box; }
+  body { background: var(--bg); }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); font-family: "SegVar", sans-serif; color: var(--ink); }
+  #ground { position: absolute; inset: 0; background: radial-gradient(1300px 900px at 50% 40%, rgba(76,141,255,.14), transparent 70%), linear-gradient(180deg, #14161c, #111318); }
+  .abs { position: absolute; left: 0; top: 0; }
+  img { display: block; max-width: none; }
+  /* 1. Microsoft's page, 1440 px wide, in a plain window */
+  #page { position: absolute; left: 0; top: 0; width: 1440px; height: 1144px; transform-origin: 0 0; border-radius: 10px; overflow: hidden; background: #fff; }
+  #bar { height: 44px; background: #20242d; display: flex; align-items: center; padding: 0 20px 0 237px; font-size: 16.5px; color: var(--ink2); white-space: pre; }
+  #bar b { color: #fff; font-weight: 600; }
+  #page > img { width: 1440px; height: 1100px; }
+  #mark { position: absolute; left: 536px; top: 124px; width: 236px; height: 56px; background: rgba(220,38,38,.17); border-bottom: 4px solid var(--rec); border-radius: 3px; transform-origin: 0 50%; }
+  #pagewin { position: absolute; left: 250px; top: 795.2px; width: 385px; height: 82.5px; border-radius: 8px; }
+  #ring { position: absolute; left: 249px; top: 824px; width: 387px; height: 24px; border: 1.8px solid var(--rec); border-radius: 5px; }
+  #patch { position: absolute; left: 238px; top: 785px; width: 410px; height: 107px; background: linear-gradient(180deg, #93b7cf, #6d8ba1); }
+  /* 2. the old tool, the new one, the Studio */
+  .tool { position: absolute; overflow: hidden; }
+  #old { left: 342px; top: 333px; width: 1232px; height: 264px; border-radius: 26px; box-shadow: 0 50px 120px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.12); }
+  #new { left: 260px; top: 393px; width: 1400px; height: 145px; border-radius: 12px; box-shadow: 0 50px 120px rgba(0,0,0,.65), 0 0 0 3px rgba(220,38,38,.9); }
+  #studio { left: 210px; top: 44px; width: 1500px; height: 844px; border-radius: 18px; box-shadow: 0 50px 120px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.14); }
+  .tool img { width: 100%; height: 100%; }
+  .name { position: absolute; left: 0; width: 1920px; top: 206px; text-align: center; font-size: 58px; font-weight: 600; letter-spacing: -.015em; white-space: pre; }
+  .name span { color: var(--muted); font-weight: 400; }
+  /* 3. steps, training, skill */
+  .card { position: absolute; border-radius: 16px; overflow: hidden; background: var(--panel); box-shadow: 0 0 0 1px rgba(255,255,255,.16), 0 34px 80px rgba(0,0,0,.6); }
+  .step { left: 500px; top: 206px; width: 920px; height: 497px; display: flex; align-items: center; justify-content: center; background: #20242d; }
+  .step img { width: 920px; }
+  #stack { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 454px; }
+  #quiz { left: 575px; top: 227px; width: 605px; height: 454px; background: #fff; }
+  #quiz img { width: 605px; }
+  #skill { left: 1225px; top: 227px; width: 605px; height: 454px; font-family: "CascMono", monospace; }
+  #skill .head { height: 46px; background: var(--side); border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 11px; padding: 0 20px 2px; font-family: "SegVar", sans-serif; font-weight: 600; font-size: 23px; }
+  .dot { width: 20px; height: 20px; border-radius: 50%; background: #e9eaee; display: flex; align-items: center; justify-content: center; }
+  .dot i { width: 12.4px; height: 12.4px; border-radius: 50%; background: var(--rec); }
+  #skill .md { padding: 14px 24px; font-size: 22px; line-height: 35px; white-space: pre; color: var(--ink2); }
+  #skill .md b { color: #fff; } #skill .h { color: var(--accent); font-weight: 700; }
+  .label { position: absolute; top: 712px; text-align: center; font-size: 44px; font-weight: 600; letter-spacing: -.012em; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15.7334" data-fps="30" data-width="1920" data-height="1080">
+  <div id="ground"></div>
+
+  <div id="page" data-layout-allow-overflow>
+    <div id="bar"><b>support.microsoft.com</b>/en-us/windows/apps/steps-recorder-deprecation</div>
+    <img src="assets/ms-page.png" alt="" />
+    <div id="mark"></div>
+    <img id="pagewin" src="assets/psr-crop.png" alt="" style="width:385px;height:82.5px" />
+    <div id="patch"></div>
+    <div id="ring"></div>
+  </div>
+
+  <div id="name-old" class="name">psr.exe <span>built into Windows</span></div>
+  <div id="name-new" class="name">steprec.exe <span>standalone app</span></div>
+  <div id="old" class="tool"><img src="assets/psr-crop.png" alt="" /></div>
+  <div id="new" class="tool"><img src="assets/toolbar.png" alt="" /></div>
+  <div id="studio" class="tool"><img src="assets/studio.png" alt="" /></div>
+
+  <div id="skill" class="card" data-layout-allow-overflow><div class="head"><div class="dot"><i></i></div>SKILL.md</div><div class="md"><div class="h"># Chart sales data from the web</div><div> </div><div>1. Select the <b>Data</b> tab.</div><div>2. Click the <b>From Web</b> button.</div><div>3. In the <b>URL</b> box, type the address.</div><div>4. Click the <b>OK</b> button.</div><div>5. Click the <b>Load</b> button.</div><div>6. Select the <b>Insert</b> tab.</div><div>7. Click the <b>PivotTable</b> button.</div><div>8. Click the <b>OK</b> button.</div><div>9. Select the <b>Product line</b> check box.</div></div></div>
+  <div id="quiz" class="card"><img src="assets/quiz.png" alt="" /></div>
+  <div id="stack">
+    <div id="s1" class="card step"><img src="assets/step01.jpg" alt="" /></div>
+    <div id="s2" class="card step"><img src="assets/step02.jpg" alt="" /></div>
+    <div id="s3" class="card step"><img src="assets/step07.jpg" alt="" /></div>
+    <div id="s4" class="card step"><img src="assets/step13.jpg" alt="" /></div>
+  </div>
+  <div id="l1" class="label" style="left:70px;width:460px">Your steps</div>
+  <div id="l2" class="label" style="left:575px;width:605px">Training module</div>
+  <div id="l3" class="label" style="left:1225px;width:605px">Agent skill</div>
+</div>
+<script>
+  // Times are the spoken words (src/vo.json) plus the voice's 14-frame start.
+  const T = { phasing: 1.68, builtin: 2.77, recorder: 3.67, so: 4.66, standalone: 6.1, beefed: 7.9, up: 8.36, now: 9.1, captures: 9.43, turns: 10.65, training: 11.42, agent: 12.6, out: 15.13 };
+  // page camera: put page point (cx, cy) at screen (sx, sy) with zoom z
+  const cam = (cx, cy, z, sx = 960, sy = 470) => ({ x: sx - cx * z, y: sy - cy * z, scale: z });
+  const A = cam(620, 200, 2), B = cam(443, 838.23, 3.2);
+  const tl = gsap.timeline({ paused: true });
+  const show = (s, t) => tl.set(s, { opacity: 1 }, t), hide = (s) => gsap.set(s, { opacity: 0 });
+  ["#old", "#new", "#studio", "#name-old", "#name-new", "#quiz", "#skill", ".step", ".label", "#ring", "#patch"].forEach(hide);
+
+  // 1. the news
+  tl.fromTo("#page", { x: A.x, y: 430, scale: 2 }, { x: A.x, y: A.y, scale: 2, duration: 0.95, ease: "expo.out" }, 0);
+  tl.fromTo("#mark", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, T.phasing);
+  tl.to("#page", { ...B, duration: 0.85, ease: "power2.inOut" }, T.builtin - 0.12);
+  tl.fromTo("#ring", { opacity: 0, scale: 1.12 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power3.out" }, T.recorder);
+
+  // 2. the window comes off the page, becomes ours, and grows
+  show("#old", T.so); show("#patch", T.so); tl.set("#ring", { opacity: 0 }, T.so);
+  tl.to("#page", { x: B.x + 170, y: B.y + 420, scale: 2.8, opacity: 0, duration: 0.55, ease: "power2.inOut" }, T.so);
+  tl.fromTo("#old", { scale: 1, x: 0, y: 0 }, { scale: 0.92, x: 2, y: 0, duration: 0.6, ease: "power3.out" }, T.so);
+  tl.fromTo("#name-old", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power2.out" }, T.so + 0.28);
+  tl.to("#name-old", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, T.standalone - 0.12);
+  tl.to("#old", { scaleX: 1.13, scaleY: 0.55, duration: 0.2, ease: "power2.in" }, T.standalone - 0.1);
+  tl.to("#old", { opacity: 0, duration: 0.07, ease: "none" }, T.standalone + 0.05);
+  tl.fromTo("#new", { scaleX: 0.92, scaleY: 1.0, opacity: 0 }, { scaleX: 1, scaleY: 1, duration: 0.34, ease: "power3.out" }, T.standalone + 0.05);
+  tl.to("#new", { opacity: 1, duration: 0.05, ease: "none" }, T.standalone + 0.05);
+  tl.fromTo("#name-new", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power2.out" }, T.standalone + 0.18);
+  tl.to("#new", { scale: 1.1, duration: 0.44, ease: "power2.out" }, T.beefed);
+  tl.to("#name-new", { opacity: 0, y: -60, duration: 0.2, ease: "power2.in" }, T.up - 0.14);
+  tl.to("#new", { scaleX: 1.14, scaleY: 4.6, opacity: 0, duration: 0.26, ease: "power2.in" }, T.up);
+  tl.fromTo("#studio", { scaleX: 0.95, scaleY: 0.2, opacity: 0 }, { scaleX: 1, scaleY: 1, opacity: 1, duration: 0.5, ease: "expo.out" }, T.up + 0.08);
+
+  // 3. what it makes
+  tl.to("#studio", { scale: 0.86, opacity: 0.16, duration: 0.6, ease: "power2.inOut" }, T.now);
+  tl.to("#studio", { opacity: 0, duration: 0.4, ease: "power1.inOut" }, T.turns);
+  [["#s1", -26, 16, -2.4], ["#s2", 20, 6, 1.6], ["#s3", -8, -8, -1], ["#s4", 10, -18, 0.9]].forEach(([s, x, y, r], i) => {
+    const t = T.captures - 0.1 + i * 0.2459;               // half beats
+    tl.fromTo(s, { x, y: y - 300, rotation: r + 7, scale: 1.14 }, { x, y, rotation: r, scale: 1, duration: 0.26, ease: "power3.in" }, t - 0.2);
+    tl.to(s, { opacity: 1, duration: 0.09, ease: "none" }, t - 0.14);
+  });
+  tl.to("#stack", { x: -660, scale: 0.5, duration: 0.62, ease: "power2.inOut" }, T.turns);
+  const word = (s, t) => tl.fromTo(s, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power2.out" }, t);
+  word("#l1", T.turns + 0.5);
+  tl.fromTo("#quiz", { x: -575, scale: 0.72, opacity: 0 }, { x: 0, scale: 1, opacity: 1, duration: 0.55, ease: "expo.out" }, T.training - 0.06); word("#l2", T.training + 0.22);
+  tl.fromTo("#skill", { x: -650, scale: 0.72, opacity: 0 }, { x: 0, scale: 1, opacity: 1, duration: 0.55, ease: "expo.out" }, T.agent - 0.06); word("#l3", T.agent + 0.22);
+  // out: everything sinks into the film's dark ground, where the hook starts
+  tl.to(["#stack", "#quiz", "#skill", ".label"], { opacity: 0, y: "+=40", duration: 0.45, ease: "power2.in" }, T.out);
+  tl.to("#ground", { opacity: 0, duration: 0.45, ease: "power1.in" }, T.out);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

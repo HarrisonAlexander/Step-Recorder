@@ -1,0 +1,119 @@
+{
+  "name": "step-recorder-excel-training",
+  "take": "../footage",
+  "vo": "../vo",
+  "out": ".",
+  "beats": [
+    "intro",
+    "task",
+    "new",
+    "typed",
+    "toolbar",
+    "from-web",
+    "url",
+    "load",
+    "loaded",
+    "pivot",
+    "why",
+    "fields",
+    "chart",
+    "read",
+    "stop",
+    "guide",
+    "studio",
+    "training",
+    "recap",
+    "end-of-take"
+  ],
+  "lines": {},
+  "pieces": {
+    "intro": [
+      [
+        "intro",
+        "task-0.1"
+      ]
+    ],
+    "task": [
+      [
+        "task+1.0",
+        "new-0.1"
+      ]
+    ],
+    "new": [
+      [
+        "new+0.7",
+        "typed"
+      ]
+    ],
+    "typed": [
+      [
+        "typed",
+        "toolbar-2.15"
+      ]
+    ],
+    "url": [
+      [
+        "url",
+        "url-sent+0.3"
+      ],
+      [
+        "load-0.9",
+        "load"
+      ]
+    ],
+    "load": [
+      [
+        "load",
+        "load-sent+0.4"
+      ],
+      [
+        "loaded-0.6",
+        "loaded"
+      ]
+    ],
+    "stop": [
+      [
+        "stop",
+        "saving+0.6"
+      ]
+    ],
+    "training": [
+      [
+        "training",
+        "training-open"
+      ],
+      [
+        "training-shown",
+        "recap"
+      ]
+    ]
+  },
+  "fast": {
+    "why": 2.2,
+    "new": 2.2,
+    "url": 2.4
+  },
+  "timing": {
+    "first_lead": 0.6,
+    "gap": 0.3,
+    "keep": 0.5,
+    "max_speed": 1.6
+  },
+  "voice": {
+    "voice_id": "YOUR_VOICE_ID",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.1,
+    "speed": 0.97,
+    "context": true
+  },
+  "loudness": {
+    "target_lufs": -18.5,
+    "peak": 0.89,
+    "denoise": 0.9
+  },
+  "captions": {
+    "replace": {}
+  }
+}

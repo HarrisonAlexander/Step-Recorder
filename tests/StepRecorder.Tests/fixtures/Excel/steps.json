@@ -1,0 +1,390 @@
+{
+  "title": "How to chart monthly sales in Excel",
+  "output": "C:\\Recordings\\demo",
+  "started": "2026-12-22T09:02:00.3614985-05:00",
+  "stopped": "2026-12-22T09:02:21.5042747-05:00",
+  "stepCount": 8,
+  "missedCount": 0,
+  "files": [],
+  "steps": [
+    {
+      "number": 1,
+      "time": "2026-12-22T09:02:07.4551962-05:00",
+      "action": "Keyboard Input",
+      "description": "User keyboard input on \"A1 (item)\" in \"demo-sales.xlsx - Excel\" [Ctrl+Home] \"Month\" [Tab] \"Sales\" [Enter] \"Jan\" [Tab] \"1200\" [Enter] \"Feb\" [Tab] \"1450\" [Enter] \"Mar\" [Tab] \"1380\" [Enter] \"Apr\" [Tab] \"1720\" [Enter] \"May\" [Tab] \"1900\" [Enter] \"Jun\" [Tab] \"2150\" [Enter]",
+      "windowTitle": "demo-sales.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45220,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20232",
+      "element": {
+        "name": "A1",
+        "controlType": "item",
+        "controlTypeId": 50029,
+        "parentControlTypeId": 50028,
+        "parentName": "Grid",
+        "automationId": "A1",
+        "className": "XLSpreadsheetCell",
+        "boundingRectangle": [
+          154,
+          300,
+          64,
+          20
+        ],
+        "value": ""
+      },
+      "uiaStack": [
+        "AutomationId:A1, ClassName:XLSpreadsheetCell, ControlType:50029, FrameworkId:, Name:A1, LocalizedControlType:item, BoundingRectangle:154,300,64,20",
+        "AutomationId:Grid, ClassName:XLSpreadsheetGrid, ControlType:50028, FrameworkId:, Name:Grid, LocalizedControlType:data grid, BoundingRectangle:128,280,1462,768",
+        "AutomationId:Sheet1, ClassName:, ControlType:50033, FrameworkId:, Name:Sheet Sheet1, LocalizedControlType:pane, BoundingRectangle:128,280,1484,768",
+        "AutomationId:demo-sales.xlsx, ClassName:ExcelGrid, ControlType:50033, FrameworkId:, Name:demo-sales, LocalizedControlType:pane, BoundingRectangle:128,280,1484,800",
+        "AutomationId:, ClassName:XLDESK, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:128,280,1484,800",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:demo-sales.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:120,60,1500,1050"
+      ],
+      "keys": "[Ctrl+Home] \"Month\" [Tab] \"Sales\" [Enter] \"Jan\" [Tab] \"1200\" [Enter] \"Feb\" [Tab] \"1450\" [Enter] \"Mar\" [Tab] \"1380\" [Enter] \"Apr\" [Tab] \"1720\" [Enter] \"May\" [Tab] \"1900\" [Enter] \"Jun\" [Tab] \"2150\" [Enter]",
+      "keyTokens": [
+        "[Ctrl+Home]",
+        "\"Month\"",
+        "[Tab]",
+        "\"Sales\"",
+        "[Enter]",
+        "\"Jan\"",
+        "[Tab]",
+        "\"1200\"",
+        "[Enter]",
+        "\"Feb\"",
+        "[Tab]",
+        "\"1450\"",
+        "[Enter]",
+        "\"Mar\"",
+        "[Tab]",
+        "\"1380\"",
+        "[Enter]",
+        "\"Apr\"",
+        "[Tab]",
+        "\"1720\"",
+        "[Enter]",
+        "\"May\"",
+        "[Tab]",
+        "\"1900\"",
+        "[Enter]",
+        "\"Jun\"",
+        "[Tab]",
+        "\"2150\"",
+        "[Enter]"
+      ],
+      "generatedInstruction": "Press [[Ctrl+Home]] (go to the first cell). Enter the data below (7 rows): type each value, press [[Tab]] to move to the next column and [[Enter]] at the end of each row.",
+      "hidden": false,
+      "screenshot": "screenshot0001.jpeg",
+      "screenshotBounds": [
+        127,
+        60,
+        1486,
+        1043
+      ]
+    },
+    {
+      "number": 2,
+      "time": "2026-12-22T09:02:07.8411622-05:00",
+      "action": "User Comment",
+      "description": "User Comment: \"The data is in A1:B7. Next, select it and insert a column chart.\"",
+      "windowTitle": "demo-sales.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45220,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20232",
+      "comment": "The data is in A1:B7. Next, select it and insert a column chart.",
+      "generatedInstruction": "The data is in A1:B7. Next, select it and insert a column chart.",
+      "hidden": false,
+      "screenshot": "screenshot0002.jpeg",
+      "screenshotBounds": [
+        127,
+        60,
+        1486,
+        1043
+      ]
+    },
+    {
+      "number": 3,
+      "time": "2026-12-22T09:02:11.4874558-05:00",
+      "action": "Keyboard Input",
+      "description": "User keyboard input on \"A1 (item)\" in \"demo-sales.xlsx - Excel\" [Ctrl+Home] [Ctrl+A]",
+      "windowTitle": "demo-sales.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45220,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20232",
+      "element": {
+        "name": "A1",
+        "controlType": "item",
+        "controlTypeId": 50029,
+        "parentControlTypeId": 50028,
+        "parentName": "Grid",
+        "automationId": "A1",
+        "className": "XLSpreadsheetCell",
+        "boundingRectangle": [
+          154,
+          300,
+          64,
+          20
+        ],
+        "value": "Month"
+      },
+      "uiaStack": [
+        "AutomationId:A1, ClassName:XLSpreadsheetCell, ControlType:50029, FrameworkId:, Name:A1, LocalizedControlType:item, BoundingRectangle:154,300,64,20",
+        "AutomationId:Grid, ClassName:XLSpreadsheetGrid, ControlType:50028, FrameworkId:, Name:Grid, LocalizedControlType:data grid, BoundingRectangle:128,280,1462,768",
+        "AutomationId:Sheet1, ClassName:, ControlType:50033, FrameworkId:, Name:Sheet Sheet1, LocalizedControlType:pane, BoundingRectangle:128,280,1484,768",
+        "AutomationId:demo-sales.xlsx, ClassName:ExcelGrid, ControlType:50033, FrameworkId:, Name:demo-sales, LocalizedControlType:pane, BoundingRectangle:128,280,1484,800",
+        "AutomationId:, ClassName:XLDESK, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:128,280,1484,800",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:demo-sales.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:120,60,1500,1050"
+      ],
+      "keys": "[Ctrl+Home] [Ctrl+A]",
+      "keyTokens": [
+        "[Ctrl+Home]",
+        "[Ctrl+A]"
+      ],
+      "generatedInstruction": "Press [[Ctrl+Home]] (go to the first cell), then [[Ctrl+A]] (select all).",
+      "hidden": false,
+      "screenshot": "screenshot0003.jpeg",
+      "screenshotBounds": [
+        127,
+        60,
+        1486,
+        1043
+      ]
+    },
+    {
+      "number": 4,
+      "time": "2026-12-22T09:02:12.1449454-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Insert (Tab Item)\" in \"demo-sales.xlsx - Excel\"",
+      "cursor": [
+        266,
+        124
+      ],
+      "windowTitle": "demo-sales.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45220,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20232",
+      "element": {
+        "name": "Insert",
+        "controlType": "Tab Item",
+        "controlTypeId": 50019,
+        "parentControlTypeId": 50018,
+        "parentName": "Ribbon Tabs",
+        "automationId": "TabInsert",
+        "className": "NetUIRibbonTab",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          240,
+          109,
+          51,
+          30
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:TabInsert, ClassName:NetUIRibbonTab, ControlType:50019, FrameworkId:Win32, Name:Insert, LocalizedControlType:Tab Item, BoundingRectangle:240,109,51,30",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50018, FrameworkId:Win32, Name:Ribbon Tabs, LocalizedControlType:Pane, BoundingRectangle:186,109,1414,30",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:demo-sales.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:120,60,1500,1050"
+      ],
+      "generatedInstruction": "Select the **Insert** tab.",
+      "hidden": false,
+      "screenshot": "screenshot0004.jpeg",
+      "screenshotBounds": [
+        127,
+        60,
+        1486,
+        1043
+      ]
+    },
+    {
+      "number": 5,
+      "time": "2026-12-22T09:02:13.3409948-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Insert Column or Bar Chart (Menu Item)\" in \"demo-sales.xlsx - Excel\"",
+      "cursor": [
+        792,
+        155
+      ],
+      "windowTitle": "demo-sales.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45220,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20232",
+      "element": {
+        "name": "Insert Column or Bar Chart",
+        "controlType": "Menu Item",
+        "controlTypeId": 50011,
+        "parentControlTypeId": 50026,
+        "parentName": "Charts",
+        "automationId": "ChartTypeColumnInsertGallery",
+        "className": "NetUIAnchor",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          772,
+          143,
+          40,
+          24
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:ChartTypeColumnInsertGallery, ClassName:NetUIAnchor, ControlType:50011, FrameworkId:Win32, Name:Insert Column or Bar Chart, LocalizedControlType:Menu Item, BoundingRectangle:772,143,40,24",
+        "AutomationId:, ClassName:NetUIChunk, ControlType:50026, FrameworkId:Win32, Name:Charts, LocalizedControlType:Group, BoundingRectangle:677,141,333,96",
+        "AutomationId:, ClassName:NetUIOrderedGroup, ControlType:50026, FrameworkId:Win32, Name:Insert, LocalizedControlType:Group, BoundingRectangle:140,139,1436,100",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50033, FrameworkId:Win32, Name:Lower Ribbon, LocalizedControlType:Pane, BoundingRectangle:136,139,1440,100",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:demo-sales.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:120,60,1500,1050"
+      ],
+      "generatedInstruction": "Click the **Insert Column or Bar Chart** button.",
+      "hidden": false,
+      "screenshot": "screenshot0005.jpeg",
+      "screenshotBounds": [
+        127,
+        60,
+        1486,
+        1043
+      ]
+    },
+    {
+      "number": 6,
+      "time": "2026-12-22T09:02:14.599624-05:00",
+      "action": "Mouse Left Click",
+      "description": "User left click on \"Clustered Column (List Item)\" in \"demo-sales.xlsx - Excel\"",
+      "cursor": [
+        802,
+        225
+      ],
+      "windowTitle": "demo-sales.xlsx - Excel",
+      "windowClass": "Net UI Tool Window",
+      "processId": 45220,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20232",
+      "element": {
+        "name": "Clustered Column",
+        "controlType": "List Item",
+        "controlTypeId": 50007,
+        "parentControlTypeId": 50026,
+        "parentName": "2-D Column",
+        "className": "NetUIGalleryButton",
+        "frameworkId": "Win32",
+        "boundingRectangle": [
+          774,
+          197,
+          56,
+          56
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:NetUIGalleryButton, ControlType:50007, FrameworkId:Win32, Name:Clustered Column, LocalizedControlType:List Item, BoundingRectangle:774,197,56,56",
+        "AutomationId:, ClassName:NetUIGalleryCategoryContainer, ControlType:50026, FrameworkId:Win32, Name:2-D Column, LocalizedControlType:Group, BoundingRectangle:774,169,224,92",
+        "AutomationId:, ClassName:NetUIGalleryContainer, ControlType:50009, FrameworkId:Win32, Name:Insert Column or Bar Chart, LocalizedControlType:Menu, BoundingRectangle:772,167,228,412",
+        "AutomationId:, ClassName:NetUIToolWindow, ControlType:50009, FrameworkId:Win32, Name:Insert Column or Bar Chart, LocalizedControlType:Menu, BoundingRectangle:772,167,228,412",
+        "AutomationId:ChartTypeColumnInsertGallery, ClassName:NetUIAnchor, ControlType:50011, FrameworkId:Win32, Name:Insert Column or Bar Chart, LocalizedControlType:Menu Item, BoundingRectangle:772,143,40,24",
+        "AutomationId:, ClassName:NetUIChunk, ControlType:50026, FrameworkId:Win32, Name:Charts, LocalizedControlType:Group, BoundingRectangle:677,141,333,96",
+        "AutomationId:, ClassName:NetUIOrderedGroup, ControlType:50026, FrameworkId:Win32, Name:Insert, LocalizedControlType:Group, BoundingRectangle:140,139,1436,100",
+        "AutomationId:, ClassName:NetUIPanViewer, ControlType:50033, FrameworkId:Win32, Name:Lower Ribbon, LocalizedControlType:Pane, BoundingRectangle:136,139,1440,100",
+        "AutomationId:, ClassName:NetUInetpane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:Pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:NetUIHWNDElement, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:Pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:NUIPane, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:MsoWorkPane, ControlType:50033, FrameworkId:Win32, Name:Ribbon, LocalizedControlType:pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:MsoCommandBar, ControlType:50021, FrameworkId:Win32, Name:, LocalizedControlType:tool bar, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:EXCEL2, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:128,61,1484,178",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:demo-sales.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:120,60,1500,1050"
+      ],
+      "generatedInstruction": "Select **Clustered Column** in the **2-D Column** list.",
+      "hidden": false,
+      "screenshot": "screenshot0006.jpeg",
+      "screenshotBounds": [
+        127,
+        60,
+        1486,
+        1043
+      ]
+    },
+    {
+      "number": 7,
+      "time": "2026-12-22T09:02:17.5594749-05:00",
+      "action": "User Comment",
+      "description": "User Comment: \"Excel adds the chart next to the data, titled from the Sales column.\"",
+      "windowTitle": "demo-sales.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45220,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20232",
+      "comment": "Excel adds the chart next to the data, titled from the Sales column.",
+      "generatedInstruction": "Excel adds the chart next to the data, titled from the Sales column.",
+      "hidden": false,
+      "screenshot": "screenshot0007.jpeg",
+      "screenshotBounds": [
+        127,
+        60,
+        1486,
+        1043
+      ]
+    },
+    {
+      "number": 8,
+      "time": "2026-12-22T09:02:20.9804268-05:00",
+      "action": "Keyboard Input",
+      "description": "User keyboard input on \"Chart 1 (chart: clustered column)\" in \"demo-sales.xlsx - Excel\" [Ctrl+S]",
+      "windowTitle": "demo-sales.xlsx - Excel",
+      "windowClass": "XLMAIN",
+      "processId": 45220,
+      "processName": "EXCEL.EXE",
+      "processPath": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+      "processVersion": "16.0.20625.20232",
+      "element": {
+        "name": "Chart 1",
+        "controlType": "chart: clustered column",
+        "controlTypeId": 50006,
+        "parentControlTypeId": 50033,
+        "parentName": "Sheet Sheet1",
+        "boundingRectangle": [
+          631,
+          529,
+          481,
+          289
+        ]
+      },
+      "uiaStack": [
+        "AutomationId:, ClassName:, ControlType:50006, FrameworkId:, Name:Chart 1, LocalizedControlType:chart: clustered column, BoundingRectangle:631,529,481,289",
+        "AutomationId:Sheet1, ClassName:, ControlType:50033, FrameworkId:, Name:Sheet Sheet1, LocalizedControlType:pane, BoundingRectangle:128,280,1484,768",
+        "AutomationId:demo-sales.xlsx, ClassName:ExcelGrid, ControlType:50033, FrameworkId:, Name:demo-sales, LocalizedControlType:pane, BoundingRectangle:128,280,1484,800",
+        "AutomationId:, ClassName:XLDESK, ControlType:50033, FrameworkId:Win32, Name:, LocalizedControlType:pane, BoundingRectangle:128,280,1484,800",
+        "AutomationId:, ClassName:XLMAIN, ControlType:50032, FrameworkId:Win32, Name:demo-sales.xlsx - Excel, LocalizedControlType:window, BoundingRectangle:120,60,1500,1050"
+      ],
+      "keys": "[Ctrl+S]",
+      "keyTokens": [
+        "[Ctrl+S]"
+      ],
+      "generatedInstruction": "Press [[Ctrl+S]] (save).",
+      "hidden": false,
+      "screenshot": "screenshot0008.jpeg",
+      "screenshotBounds": [
+        127,
+        60,
+        1486,
+        1043
+      ]
+    }
+  ]
+}

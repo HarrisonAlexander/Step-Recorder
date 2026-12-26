@@ -1,0 +1,17 @@
+[
+  {"id": "intro",   "text": "We heard Windows is phasing out its built-in Steps Recorder. So we ported it into a standalone app, and beefed it up. Now it captures your steps, and turns them into training material and agent skills."},
+  {"id": "hook",    "text": "Someone on your team knows exactly how this is done. And everyone keeps asking them."},
+  {"id": "brand",   "text": "This is Step Recorder. You do the task once. It does the explaining."},
+  {"id": "record",  "text": "Press record, and work the way you always do. Every click, and every entry, becomes a step."},
+  {"id": "why",     "text": "Then add the one thing a screenshot can't show: why."},
+  {"id": "guide",   "text": "Press stop, and the guide is already there. Every step, every picture, and your reason, right where it belongs."},
+  {"id": "studio",  "text": "Now polish it in the Studio. Reword a step, change the order, or cover anything private."},
+  {"id": "publish", "text": "Then publish that one recording as whatever people need."},
+  {"id": "train",   "text": "A training module, with a quiz."},
+  {"id": "video",   "text": "A tutorial video you never had to film."},
+  {"id": "skill",   "text": "And a skill, that teaches an AI assistant the same job."},
+  {"id": "ask",     "text": "So give it a blank workbook, and just ask."},
+  {"id": "agent",   "text": "Claude opens the skill, takes the mouse, and does the work. Real clicks, in real Excel."},
+  {"id": "result",  "text": "Same steps. Same chart. Same total."},
+  {"id": "outro",   "text": "Step Recorder. Record a task once. Reuse it everywhere."}
+]

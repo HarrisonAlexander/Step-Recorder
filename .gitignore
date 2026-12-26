@@ -1,0 +1,14 @@
+# build output
+bin/
+obj/
+!skill/step-recorder/bin/
+*.user
+.vs/
+# Office lock files
+~$*
+# speech model for offline PCs (build.ps1 -WithModel)
+app/models/
+# test output
+TestResults/
+# Claude Code worktrees and local state
+.claude/

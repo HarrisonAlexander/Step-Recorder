@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>steprec</AssemblyName>
+    <RootNamespace>StepRecorder</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Version>1.0.0</Version>
+    <Product>Step Recorder (standalone psr.exe clone)</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The Studio page; written to %LOCALAPPDATA%\StepRecorder\studio-app at start (Studio.WriteApp). -->
+    <EmbeddedResource Include="studio\*.*" LogicalName="studio/%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Built-in transcription: whisper.cpp (with and without AVX), the Visual C++
+         runtime it needs, and the Silero speech detector.
+         Unpacked to %LOCALAPPDATA%\StepRecorder\whisper on first use (BuiltInWhisper). -->
+    <EmbeddedResource Include="$(PkgWhisper_net_Runtime)\build\win-x64\*.dll" LogicalName="whisper/avx/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(PkgWhisper_net_Runtime_NoAvx)\build\win-x64\*.dll" LogicalName="whisper/noavx/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="whisper\vcrt\*.dll" LogicalName="whisper/vcrt/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="whisper\ggml-silero-v6.2.0.bin" LogicalName="whisper/ggml-silero-v6.2.0.bin" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Anthropic" Version="13.24.0" />
+    <PackageReference Include="Interop.UIAutomationClient" Version="10.19041.0" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4402.50" />
+    <PackageReference Include="NAudio" Version="3.4.0" />
+    <PackageReference Include="Whisper.net" Version="1.9.6" />
+    <!-- Only the win-x64 engine is used, embedded below; their build targets would copy every platform. -->
+    <PackageReference Include="Whisper.net.Runtime" Version="1.9.6" GeneratePathProperty="true" ExcludeAssets="all" />
+    <PackageReference Include="Whisper.net.Runtime.NoAvx" Version="1.9.6" GeneratePathProperty="true" ExcludeAssets="all" />
+  </ItemGroup>
+
+</Project>
